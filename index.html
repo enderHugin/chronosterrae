@@ -5432,13 +5432,17 @@ function artEnsure() {
     if (ART.data || ART.loading || ART.failed) return;
     ART.loading = getJSON('./data/sky/constellation-art.json').then((j) => { ART.data = j; artRedraw(); }).catch(() => { ART.failed = true; }).then(() => { ART.loading = null; });
 }
-/** Imagen del dibujo (se pide la primera vez que hace falta; al llegar, se vuelve a dibujar el cielo). */
-function artImg(iau) {
+/** Imagen del dibujo (se pide la primera vez que hace falta; al llegar, se vuelve a dibujar el cielo). want: para verla ya (no solo adelantar
+ *  la carga). Si llega tarde, cuando el dibujo ya se estaba apagando porque la vista se habia parado, se vuelve a encender un momento (y se
+ *  apaga despacio, como siempre): si no, no se veia «a la primera» (el creador, 2026-12-01). */
+function artImg(iau, want) {
     if (!ART.data) return null;
     let e = ART.imgs.get(iau);
+    if (e && e.failAt && performance.now() - e.failAt > 10000) { ART.imgs.delete(iau); e = null; }      // fallo de red: otra vez, pasados 10 s
+    if (e && want && !e.ok && !e.want) e.want = performance.now();
     if (!e) {
         const a = ART.data.art[iau]; if (!a) return null;
-        const img = new Image(); e = { img, ok: false }; ART.imgs.set(iau, e);
+        const img = new Image(); e = { img, ok: false, want: want ? performance.now() : 0 }; ART.imgs.set(iau, e);
         img.crossOrigin = 'anonymous'; img.decoding = 'async';
         img.onload = () => {
             // con mas contraste (ChronosSkyArt.toneImage; el creador, 2026-11-26): una vez por imagen, en un lienzo que la sustituye. Si el navegador
@@ -5449,7 +5453,11 @@ function artImg(iau) {
                 ChronosSkyArt.toneImage(d.data, c.width, c.height); x.putImageData(d, 0, 0); e.img = c;
             } catch (err) { /* sin contraste */ }
             e.ok = true; artRedraw();
+            const now = performance.now();
+            if (e.want && now - e.want < 8000) Object.keys(ART.mot).forEach((k) => { if (now - ART.mot[k].last < 3000) artMoved(k); });
         };
+        // si falla (red), se vuelve a intentar mas tarde (no nunca, y no en cada fotograma)
+        img.onerror = () => { e.failAt = performance.now(); };
         img.src = ART.data.meta.images + a.file;
     }
     return e.ok ? e.img : null;

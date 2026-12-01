@@ -119,5 +119,23 @@ check('motion: con el nivel a 0 los dibujos no se pintan ni responden al toque; 
     return a[0] === 0 && A.hit(P, 400, 300) === null && /opts\.artLevel\)/.test(sp) && !/artLevel/.test(sv)
         && /artLevel\('space'\)/.test(html) && /artLevel\('solar'\)/.test(html) && /artLevel: artLevel\('point'\)/.test(html) && /map\.on\('dragend', \(\) => \{ ART\.released = true; artReleased\('space'\); \}\)/.test(html);
 });
+// «A veces no se logra mostrar a la primera, y aparece al visualizar otra y volver» (2026-12-01): la imagen se pedia solo al verse
+check('prefetch: quieto (nivel 0), los dibujos mas cercanos al centro piden ya su imagen (como adelanto); el resto no', () => {
+    const P = [at('Ori', 410, 300), at('Tau', 250, 250), at('Gem', 600, 120), at('CMa', 380, 520), at('Lep', 40, 760)];
+    const a = A.focus(P, 400, 300, 600, null, 0); const asked = [];
+    const ctx = { save() {}, restore() {}, drawImage() {}, beginPath() {}, moveTo() {}, lineTo() {}, closePath() {}, clip() {}, setTransform() {} };
+    A.draw(ctx, P, (iau, want) => { asked.push(iau + (want ? '!' : '?')); return null; }, a, null);
+    return a.every((x) => x === 0) && asked.length === A.PREFETCH && asked.every((x) => x.endsWith('?')) && asked[0] === 'Ori?' && !asked.includes('Lep?');
+});
+check('prefetch: moviendose, el central se pide para verlo (want) y los demas cercanos como adelanto', () => {
+    const P = [at('Ori', 410, 300), at('Tau', 250, 250), at('Gem', 600, 120)];
+    const a = A.focus(P, 400, 300, 600, null, 1); const asked = [];
+    const ctx = { save() {}, restore() {}, drawImage() {}, beginPath() {}, moveTo() {}, lineTo() {}, closePath() {}, clip() {}, setTransform() {} };
+    A.draw(ctx, P, (iau, want) => { asked.push(iau + (want ? '!' : '?')); return null; }, a, null);
+    return asked.includes('Ori!') && !asked.includes('Ori?') && asked.includes('Tau?') && asked.includes('Gem?');
+});
+check('index.html: la imagen que llega tarde (pedida para verse) vuelve a encender el dibujo si la vista se movio hace poco; un fallo de red se reintenta', () =>
+    /if \(e\.want && now - e\.want < 8000\) Object\.keys\(ART\.mot\)\.forEach\(\(k\) => \{ if \(now - ART\.mot\[k\]\.last < 3000\) artMoved\(k\); \}\);/.test(html)
+    && /img\.onerror = \(\) => \{ e\.failAt = performance\.now\(\); \};/.test(html) && /e\.failAt && performance\.now\(\) - e\.failAt > 10000/.test(html));
 if (fails) { console.log('\n' + fails + ' prueba(s) fallida(s)'); process.exit(1); }
 console.log('\nDibujos de constelaciones: todo verde.');

@@ -132,6 +132,7 @@
      * Las lineas y los nombres de las constelaciones no cambian.
      */
     const FOCUS = { near: 0.2, far: 0.9, band: 0.12 };
+    const PREFETCH = 3;
     const smooth = (e0, e1, x) => { const t = Math.max(0, Math.min(1, (x - e0) / (e1 - e0))); return t * t * (3 - 2 * t); };
     /** Centro en pantalla de un dibujo colocado (media de los puntos de su malla). */
     function centerOf(p) {
@@ -144,8 +145,13 @@
         const R = 0.5 * m; const a = alpha == null ? ALPHA : alpha; const lv = level == null ? 1 : Math.max(0, Math.min(1, level));
         const d = placed.map((p) => { const c = centerOf(p); return c ? Math.hypot(c[0] - cx, c[1] - cy) : Infinity; });
         const dmin = Math.min(Infinity, ...d);
+        // los PREFETCH mas cercanos al centro (dentro de FOCUS.far R) piden ya su imagen, aunque la vista este quieta y no se vean: el creador
+        // (2026-12-01): «a veces no se logra mostrar a la primera, y aparece al visualizar otra y volver» (la imagen se pedia solo al verse, y
+        // llegaba cuando el dibujo ya se habia apagado)
+        const near = d.map((x, k) => [x, k]).filter(([x]) => x < FOCUS.far * R).sort((u, v) => u[0] - v[0]).slice(0, PREFETCH).map(([, k]) => k);
         return placed.map((p, k) => {
             p.wt = Number.isFinite(d[k]) ? lv * (1 - smooth(FOCUS.near * R, FOCUS.far * R, d[k])) * (1 - smooth(0, FOCUS.band * R, d[k] - dmin)) : 0;
+            p.pre = near.includes(k);
             return p.wt * a;
         });
     }
@@ -206,10 +212,12 @@
         return data;
     }
 
-    /** alpha: un numero para todos, o uno por dibujo (focus). Los que quedan casi a 0 no se pintan (ni se pide su imagen). */
+    /** alpha: un numero para todos, o uno por dibujo (focus). Los que quedan casi a 0 no se pintan. img(iau, want): la imagen o null si aun
+     *  no ha llegado; want = true si es para verla ya, false si solo se adelanta su carga (los p.pre de focus). */
     function draw(ctx, placed, img, alpha, off) {
         if (!placed.length) return;
         const al = (k) => (Array.isArray(alpha) ? alpha[k] : alpha == null ? ALPHA : alpha);
+        placed.forEach((p, k) => { if (p.pre && !(al(k) > 0.002)) img(p.iau, false); });
         const tri = (c2, im, k, p) => triangles(p).forEach(([s, d]) => {
             const M = affine3(s, d); if (!M) return;
             // el triangulo de pantalla, medio pixel mas grande (sin rendijas entre vecinos del mismo dibujo)
@@ -224,7 +232,7 @@
         });
         if (!off) {        // sin lienzo aparte (pruebas): directo, con costuras
             ctx.save(); ctx.globalCompositeOperation = 'screen';
-            placed.forEach((p, k) => { if (!(al(k) > 0.002)) return; const im = img(p.iau); if (im) { ctx.globalAlpha = al(k); tri(ctx, im, (im.naturalWidth || im.width) / p.w, p); } });
+            placed.forEach((p, k) => { if (!(al(k) > 0.002)) return; const im = img(p.iau, true); if (im) { ctx.globalAlpha = al(k); tri(ctx, im, (im.naturalWidth || im.width) / p.w, p); } });
             ctx.restore(); return;
         }
         if (off.width !== ctx.canvas.width || off.height !== ctx.canvas.height) { off.width = ctx.canvas.width; off.height = ctx.canvas.height; }
@@ -234,7 +242,7 @@
         // y se suma al cielo antes del siguiente: los que se solapan se ven los dos.
         placed.forEach((p, k) => {
             const a = al(k); if (!(a > 0.002)) return;
-            const im = img(p.iau); if (!im) return;
+            const im = img(p.iau, true); if (!im) return;
             let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
             p.pts.forEach((q) => { if (!q) return; const X = T.a * q[0] + T.c * q[1] + T.e; const Y = T.b * q[0] + T.d * q[1] + T.f; if (X < x0) x0 = X; if (X > x1) x1 = X; if (Y < y0) y0 = Y; if (Y > y1) y1 = Y; });
             const bx = Math.max(0, Math.floor(x0) - 2); const by = Math.max(0, Math.floor(y0) - 2); const bw = Math.min(W, Math.ceil(x1) + 2) - bx; const bh = Math.min(H, Math.ceil(y1) + 2) - by;
@@ -292,5 +300,5 @@
         return { section: title, text: (at > lim * 0.5 ? cut.slice(0, at + 1) : cut).trim() + ' …' };
     }
 
-    return { affine3, hipIndex, sphereMap, dirAt, place, triangles, draw, inQuad, hit, pickSection, TONE, ALPHA, toneLut, blur, toneImage, FOCUS, focus, centerOf, MOTION, motion, motionLevel, motionMove, motionStop, motionBusy };
+    return { affine3, hipIndex, sphereMap, dirAt, place, triangles, draw, inQuad, hit, pickSection, TONE, ALPHA, toneLut, blur, toneImage, FOCUS, PREFETCH, focus, centerOf, MOTION, motion, motionLevel, motionMove, motionStop, motionBusy };
 });
