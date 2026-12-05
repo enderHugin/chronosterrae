@@ -1,0 +1,7952 @@
+[
+  {
+    "name": "pirineos-2026-oscuro",
+    "ms": 17454,
+    "fases": {
+      "vista": 93,
+      "prep": 93,
+      "quieto": 16154,
+      "captura": 17402,
+      "medidas": 17454
+    },
+    "heapMB": [
+      16,
+      16,
+      17,
+      16
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 98,
+      "gpu-process": 231,
+      "utility": 98,
+      "renderer": 706
+    },
+    "pageMB": 120,
+    "labels": {
+      "place:town": {
+        "n": 1,
+        "ejemplos": [
+          "Elizondo"
+        ]
+      },
+      "place:village": {
+        "n": 19,
+        "ejemplos": [
+          "Urepel",
+          "Aldudes",
+          "Luzaide / Valcarlos",
+          "Arnéguy",
+          "Banca",
+          "Estérençuby"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 11,
+    "detail": "full",
+    "gap": true,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 11,
+      "bounds": [
+        -1.57,
+        42.95,
+        -1.13,
+        43.15
+      ],
+      "view": [
+        -2.11,
+        42.43,
+        -0.59,
+        43.67
+      ],
+      "corners": [
+        [
+          -2.19,
+          43.73
+        ],
+        [
+          -0.51,
+          43.73
+        ],
+        [
+          -0.51,
+          42.37
+        ],
+        [
+          -2.19,
+          42.37
+        ]
+      ],
+      "grid": [
+        1000,
+        1100
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 4,
+    "seaCpu": 19.3,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "europa-1606-oscuro",
+    "ms": 21740,
+    "fases": {
+      "vista": 100,
+      "prep": 100,
+      "quieto": 17658,
+      "captura": 21734,
+      "medidas": 21740
+    },
+    "heapMB": [
+      16,
+      16,
+      19,
+      16
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 98,
+      "gpu-process": 307,
+      "utility": 108,
+      "renderer": 599
+    },
+    "pageMB": 137,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3.3,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3.3,
+      "bounds": [
+        -80.52,
+        3.69,
+        100.52,
+        68.81
+      ],
+      "view": [
+        -80.52,
+        3.69,
+        100.52,
+        74.74
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 40,
+    "seaCpu": 8,
+    "proj": "globe",
+    "sphereCover": 0.982,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 15.489971096637515,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "leyenda-tableta-1939-oscuro",
+    "ms": 19186,
+    "fases": {
+      "vista": 848,
+      "prep": 8596,
+      "quieto": 14078,
+      "captura": 19180,
+      "medidas": 19186
+    },
+    "heapMB": [
+      16,
+      16,
+      19,
+      16
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 98,
+      "gpu-process": 396,
+      "utility": 110,
+      "renderer": 679
+    },
+    "pageMB": 157,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.2,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.2,
+      "bounds": [
+        -14,
+        30.21,
+        38,
+        64.26
+      ],
+      "view": [
+        -19.69,
+        26.3,
+        43.69,
+        68.17
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 90,
+    "seaCpu": 6.8,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 552,
+      "f": 155,
+      "filas": 59,
+      "elegido": "wd.q289972.built",
+      "tomada": true,
+      "paises": 64,
+      "ms": 50
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "leyenda-movil-1939-oscuro",
+    "ms": 11291,
+    "fases": {
+      "vista": 1046,
+      "prep": 3697,
+      "quieto": 8579,
+      "captura": 11284,
+      "medidas": 11291
+    },
+    "heapMB": [
+      16,
+      16,
+      17,
+      16
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 98,
+      "gpu-process": 363,
+      "utility": 110,
+      "renderer": 674
+    },
+    "pageMB": 165,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3.6,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3.6,
+      "bounds": [
+        -7.27,
+        29.72,
+        31.27,
+        65.53
+      ],
+      "view": [
+        -11.62,
+        25.63,
+        35.62,
+        69.62
+      ],
+      "corners": [
+        [
+          -12.96,
+          70.07
+        ],
+        [
+          36.96,
+          70.07
+        ],
+        [
+          36.96,
+          24.43
+        ],
+        [
+          -12.96,
+          24.43
+        ]
+      ],
+      "grid": [
+        365,
+        543
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 90,
+    "seaCpu": 6.8,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 552,
+      "f": 139,
+      "filas": 68,
+      "elegido": "wd.q223079.built",
+      "tomada": true,
+      "paises": 64,
+      "ms": 15
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "leyenda-escritorio-1879-oscuro",
+    "ms": 14986,
+    "fases": {
+      "vista": 556,
+      "prep": 7149,
+      "quieto": 10659,
+      "captura": 14982,
+      "medidas": 14986
+    },
+    "heapMB": [
+      16,
+      16,
+      18,
+      16
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 98,
+      "gpu-process": 424,
+      "utility": 113,
+      "renderer": 714
+    },
+    "pageMB": 183,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 1.6,
+    "detail": null,
+    "gap": false,
+    "cut": true,
+    "far": true,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3.6,
+      "bounds": [
+        -56.57,
+        17.85,
+        80.57,
+        64.54
+      ],
+      "view": [
+        -70.78,
+        12.68,
+        94.78,
+        69.71
+      ],
+      "corners": [
+        [
+          -71.97,
+          70.12
+        ],
+        [
+          95.97,
+          70.12
+        ],
+        [
+          95.97,
+          11.51
+        ],
+        [
+          -71.97,
+          11.51
+        ]
+      ],
+      "grid": [
+        1100,
+        578
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 124,
+    "seaCpu": 6.6,
+    "proj": "globe",
+    "sphereCover": 0.169,
+    "rueda": {
+      "n": 84,
+      "f": 38,
+      "filas": 54,
+      "elegido": "wd.q99309.built",
+      "tomada": true,
+      "paises": 5,
+      "ms": 26
+    },
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 14.470740711778168,
+    "btn": false,
+    "status": "×"
+  },
+  {
+    "name": "leyenda-tableta-1939-mapa-oscuro",
+    "ms": 16725,
+    "fases": {
+      "vista": 952,
+      "prep": 3425,
+      "quieto": 15477,
+      "captura": 16720,
+      "medidas": 16725
+    },
+    "heapMB": [
+      16,
+      16,
+      19,
+      16
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 98,
+      "gpu-process": 445,
+      "utility": 113,
+      "renderer": 733
+    },
+    "pageMB": 211,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.2,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.2,
+      "bounds": [
+        -14,
+        30.21,
+        38,
+        64.26
+      ],
+      "view": [
+        -19.69,
+        26.3,
+        43.69,
+        68.17
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 126,
+    "seaCpu": 6.6,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 552,
+      "f": 103,
+      "filas": 92,
+      "elegido": "wd.q18068.built",
+      "tomada": true,
+      "paises": 64,
+      "ms": 31
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "leyenda-tableta-1939-lista-oscuro",
+    "ms": 18052,
+    "fases": {
+      "vista": 2026,
+      "prep": 4545,
+      "quieto": 11972,
+      "captura": 18041,
+      "medidas": 18052
+    },
+    "heapMB": [
+      16,
+      16,
+      19,
+      16
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 98,
+      "gpu-process": 441,
+      "utility": 113,
+      "renderer": 685
+    },
+    "pageMB": 189,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.2,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.2,
+      "bounds": [
+        -14,
+        30.21,
+        38,
+        64.26
+      ],
+      "view": [
+        -19.69,
+        26.3,
+        43.69,
+        68.17
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 126,
+    "seaCpu": 6.6,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 552,
+      "f": 241,
+      "filas": 100,
+      "elegido": "wd.q9215.death",
+      "tomada": true,
+      "paises": 64,
+      "ms": 31
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "leyenda-movil-1964-rueda-oscuro",
+    "ms": 16316,
+    "fases": {
+      "vista": 878,
+      "prep": 12453,
+      "quieto": 15963,
+      "captura": 16312,
+      "medidas": 16316
+    },
+    "heapMB": [
+      16,
+      16,
+      17,
+      16
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 98,
+      "gpu-process": 397,
+      "utility": 113,
+      "renderer": 712
+    },
+    "pageMB": 196,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.358871435355834,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.36,
+      "bounds": [
+        -3.18,
+        32.26,
+        15.24,
+        54.74
+      ],
+      "view": [
+        -5.52,
+        29.52,
+        17.59,
+        57.48
+      ],
+      "corners": [
+        [
+          -6.67,
+          58.1
+        ],
+        [
+          18.74,
+          58.1
+        ],
+        [
+          18.74,
+          28.5
+        ],
+        [
+          -6.67,
+          28.5
+        ]
+      ],
+      "grid": [
+        272,
+        449
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 126,
+    "seaCpu": 6.6,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 632,
+      "f": 112,
+      "filas": 68,
+      "elegido": "wd.q202150.built",
+      "tomada": true,
+      "paises": 72,
+      "ms": 20
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 17.55541462476974,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "leyenda-movil-1964-rueda-lista-oscuro",
+    "ms": 21746,
+    "fases": {
+      "vista": 1017,
+      "prep": 16055,
+      "quieto": 21428,
+      "captura": 21744,
+      "medidas": 21746
+    },
+    "heapMB": [
+      16,
+      17,
+      17,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 102,
+      "gpu-process": 230,
+      "utility": 99,
+      "renderer": 426
+    },
+    "pageMB": 125,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.222487345056148,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.22,
+      "bounds": [
+        -8.15,
+        37.41,
+        13.02,
+        59.92
+      ],
+      "view": [
+        -10.77,
+        34.66,
+        15.64,
+        62.67
+      ],
+      "corners": [
+        [
+          -12.09,
+          63.27
+        ],
+        [
+          16.96,
+          63.27
+        ],
+        [
+          16.96,
+          33.57
+        ],
+        [
+          -12.09,
+          33.57
+        ]
+      ],
+      "grid": [
+        291,
+        468
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 10,
+    "seaCpu": 14.4,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 632,
+      "f": 94,
+      "filas": 67,
+      "elegido": "wd.q271639.built",
+      "tomada": true,
+      "paises": 72,
+      "ms": 4
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 17.55541462476974,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "leyenda-escritorio-1939-rueda-lista-oscuro",
+    "ms": 34355,
+    "fases": {
+      "vista": 458,
+      "prep": 25591,
+      "quieto": 33077,
+      "captura": 34348,
+      "medidas": 34355
+    },
+    "heapMB": [
+      17,
+      17,
+      19,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 102,
+      "gpu-process": 330,
+      "utility": 100,
+      "renderer": 449
+    },
+    "pageMB": 115,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.225439228672284,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.23,
+      "bounds": [
+        -33.01,
+        32.43,
+        35.72,
+        57.7
+      ],
+      "view": [
+        -40.39,
+        29.4,
+        43.1,
+        60.73
+      ],
+      "corners": [
+        [
+          -41.66,
+          61.35
+        ],
+        [
+          44.37,
+          61.35
+        ],
+        [
+          44.37,
+          28.29
+        ],
+        [
+          -41.66,
+          28.29
+        ]
+      ],
+      "grid": [
+        1100,
+        623
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 28,
+    "seaCpu": 9.7,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 506,
+      "f": 186,
+      "filas": 54,
+      "elegido": "wd.q671.discovery",
+      "tomada": true,
+      "paises": 59,
+      "ms": 38
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "costa-natural-iberia-1924-oscuro",
+    "ms": 11283,
+    "fases": {
+      "vista": 164,
+      "prep": 164,
+      "quieto": 9938,
+      "captura": 11275,
+      "medidas": 11283
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 102,
+      "gpu-process": 326,
+      "utility": 100,
+      "renderer": 491
+    },
+    "pageMB": 163,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.3,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.3,
+      "bounds": [
+        -29.56,
+        25.11,
+        35.56,
+        51.8
+      ],
+      "view": [
+        -36.57,
+        21.94,
+        42.57,
+        54.97
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 32,
+    "seaCpu": 9.1,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 13.839389755643003,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "costa-natural-valencia-1924-oscuro",
+    "ms": 11004,
+    "fases": {
+      "vista": 50,
+      "prep": 50,
+      "quieto": 9072,
+      "captura": 10996,
+      "medidas": 11004
+    },
+    "heapMB": [
+      17,
+      17,
+      19,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 102,
+      "gpu-process": 344,
+      "utility": 101,
+      "renderer": 477
+    },
+    "pageMB": 145,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.55,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.55,
+      "bounds": [
+        -24.05,
+        27.31,
+        27.05,
+        49.16
+      ],
+      "view": [
+        -29.66,
+        24.63,
+        32.66,
+        51.85
+      ],
+      "corners": [
+        [
+          -30.8,
+          52.55
+        ],
+        [
+          33.8,
+          52.55
+        ],
+        [
+          33.8,
+          23.58
+        ],
+        [
+          -30.8,
+          23.58
+        ]
+      ],
+      "grid": [
+        1100,
+        642
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 62,
+    "seaCpu": 7.9,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 13.839389755643003,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "costa-2011-iberia-ancho-oscuro",
+    "ms": 29177,
+    "fases": {
+      "vista": 927,
+      "prep": 927,
+      "quieto": 21791,
+      "captura": 29174,
+      "medidas": 29177
+    },
+    "heapMB": [
+      17,
+      17,
+      22,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 102,
+      "gpu-process": 433,
+      "utility": 102,
+      "renderer": 413
+    },
+    "pageMB": 129,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.45,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.45,
+      "bounds": [
+        -50.49,
+        18.59,
+        53.49,
+        53.04
+      ],
+      "view": [
+        -61.39,
+        14.64,
+        64.39,
+        56.99
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 82,
+    "seaCpu": 7.4,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 12.671762553977786,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "costa-2011-bering-oeste-oscuro",
+    "ms": 28643,
+    "fases": {
+      "vista": 1108,
+      "prep": 1108,
+      "quieto": 22249,
+      "captura": 28640,
+      "medidas": 28643
+    },
+    "heapMB": [
+      17,
+      17,
+      21,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 102,
+      "gpu-process": 470,
+      "utility": 103,
+      "renderer": 507
+    },
+    "pageMB": 145,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3.2,
+    "detail": null,
+    "gap": false,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3.2,
+      "bounds": [
+        80.68,
+        16.8,
+        273.52,
+        80.34
+      ],
+      "view": [
+        73.42,
+        16.8,
+        280.78,
+        84
+      ],
+      "hidden": "span"
+    },
+    "sea": "visible",
+    "seaTiles": 124,
+    "seaCpu": 6.5,
+    "proj": "globe",
+    "sphereCover": 0.88,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 12.671762553977786,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "costa-2011-bering-este-oscuro",
+    "ms": 14919,
+    "fases": {
+      "vista": 927,
+      "prep": 927,
+      "quieto": 14075,
+      "captura": 14916,
+      "medidas": 14919
+    },
+    "heapMB": [
+      17,
+      17,
+      21,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 102,
+      "gpu-process": 482,
+      "utility": 103,
+      "renderer": 510
+    },
+    "pageMB": 148,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3.2,
+    "detail": null,
+    "gap": false,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3.2,
+      "bounds": [
+        -273.72,
+        16.8,
+        -80.88,
+        80.34
+      ],
+      "view": [
+        -280.98,
+        16.8,
+        -73.62,
+        84
+      ],
+      "hidden": "span"
+    },
+    "sea": "visible",
+    "seaTiles": 127,
+    "seaCpu": 6.6,
+    "proj": "globe",
+    "sphereCover": 0.88,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 12.671762553977786,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "costa-2021-artico-ipad-oscuro",
+    "ms": 17103,
+    "fases": {
+      "vista": 1015,
+      "prep": 1015,
+      "quieto": 16641,
+      "captura": 17101,
+      "medidas": 17103
+    },
+    "heapMB": [
+      17,
+      17,
+      19,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 102,
+      "gpu-process": 462,
+      "utility": 107,
+      "renderer": 959
+    },
+    "pageMB": 403,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3.9,
+    "detail": null,
+    "gap": true,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3.9,
+      "bounds": [
+        123.57,
+        62.05,
+        191.43,
+        80.05
+      ],
+      "view": [
+        116.29,
+        59.75,
+        198.71,
+        82.35
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 148,
+    "seaCpu": 6.5,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "estrecho-2026-oscuro",
+    "ms": 20738,
+    "fases": {
+      "vista": 77,
+      "prep": 77,
+      "quieto": 20366,
+      "captura": 20683,
+      "medidas": 20738
+    },
+    "heapMB": [
+      17,
+      17,
+      18,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 100,
+      "gpu-process": 246,
+      "utility": 100,
+      "renderer": 641
+    },
+    "pageMB": 122,
+    "labels": {
+      "place:city": {
+        "n": 8,
+        "ejemplos": [
+          "Jerez de la Frontera",
+          "Asilah",
+          "Tangier",
+          "Tétouan",
+          "Marbella",
+          "Fuengirola"
+        ]
+      },
+      "place:town": {
+        "n": 13,
+        "ejemplos": [
+          "Rota",
+          "Sanlúcar de Barrameda",
+          "Torremolinos",
+          "Ubrique",
+          "Ronda",
+          "Nerja"
+        ]
+      },
+      "water_name:bay": {
+        "n": 1,
+        "ejemplos": [
+          "Golfo de Cádiz"
+        ]
+      },
+      "water_name:sea": {
+        "n": 1,
+        "ejemplos": [
+          "Alboran Sea"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 8,
+    "detail": "full",
+    "gap": true,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 8,
+      "bounds": [
+        -7.39,
+        35.09,
+        -3.81,
+        36.89
+      ],
+      "view": [
+        -8.25,
+        34.41,
+        -2.95,
+        37.57
+      ],
+      "corners": [
+        [
+          -8.48,
+          37.75
+        ],
+        [
+          -2.72,
+          37.75
+        ],
+        [
+          -2.72,
+          34.23
+        ],
+        [
+          -8.48,
+          34.23
+        ]
+      ],
+      "grid": [
+        1100,
+        833
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 12,
+    "seaCpu": 16.6,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "europa-1945-lejos-oscuro",
+    "ms": 10339,
+    "fases": {
+      "vista": 100,
+      "prep": 100,
+      "quieto": 8043,
+      "captura": 10336,
+      "medidas": 10339
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 100,
+      "gpu-process": 354,
+      "utility": 112,
+      "renderer": 754
+    },
+    "pageMB": 132,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3,
+    "detail": null,
+    "gap": false,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3,
+      "bounds": [
+        -83.04,
+        2.75,
+        107.04,
+        75.23
+      ],
+      "view": [
+        -89,
+        2.75,
+        113,
+        82.09
+      ],
+      "hidden": "span"
+    },
+    "sea": "visible",
+    "seaTiles": 58,
+    "seaCpu": 7,
+    "proj": "globe",
+    "sphereCover": 0.894,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 16.723882435966203,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "europa-1945-oscuro",
+    "ms": 12909,
+    "fases": {
+      "vista": 70,
+      "prep": 70,
+      "quieto": 10895,
+      "captura": 12897,
+      "medidas": 12909
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 100,
+      "gpu-process": 394,
+      "utility": 111,
+      "renderer": 683
+    },
+    "pageMB": 147,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -30.48,
+        32.81,
+        54.48,
+        61.78
+      ],
+      "view": [
+        -39.47,
+        29.41,
+        63.47,
+        65.18
+      ],
+      "corners": [
+        [
+          -40.8,
+          65.73
+        ],
+        [
+          64.8,
+          65.73
+        ],
+        [
+          64.8,
+          28.25
+        ],
+        [
+          -40.8,
+          28.25
+        ]
+      ],
+      "grid": [
+        1100,
+        611
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 88,
+    "seaCpu": 7.1,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 16.723882435966203,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "europa-1945-oculto-oscuro",
+    "ms": 9914,
+    "fases": {
+      "vista": 53,
+      "prep": 106,
+      "quieto": 8553,
+      "captura": 9895,
+      "medidas": 9914
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 100,
+      "gpu-process": 396,
+      "utility": 111,
+      "renderer": 555
+    },
+    "pageMB": 148,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4,
+    "detail": null,
+    "gap": false,
+    "cut": true,
+    "far": false,
+    "off": true,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -30.48,
+        32.81,
+        54.48,
+        61.78
+      ],
+      "view": [
+        -39.47,
+        29.41,
+        63.47,
+        65.18
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 88,
+    "seaCpu": 7.1,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 16.723882435966203,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "asia-2010-globo-oscuro",
+    "ms": 10253,
+    "fases": {
+      "vista": 199,
+      "prep": 199,
+      "quieto": 9531,
+      "captura": 10242,
+      "medidas": 10253
+    },
+    "heapMB": [
+      17,
+      17,
+      19,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 100,
+      "gpu-process": 418,
+      "utility": 113,
+      "renderer": 630
+    },
+    "pageMB": 214,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 2.2,
+    "detail": null,
+    "gap": false,
+    "cut": true,
+    "far": true,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -30.48,
+        32.81,
+        54.48,
+        61.78
+      ],
+      "view": [
+        -39.47,
+        29.41,
+        63.47,
+        65.18
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 118,
+    "seaCpu": 6.3,
+    "proj": "globe",
+    "sphereCover": 0.364,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 12.671762553977786,
+    "btn": false,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "asia-2010-cerca-oscuro",
+    "ms": 17340,
+    "fases": {
+      "vista": 103,
+      "prep": 103,
+      "quieto": 15423,
+      "captura": 17243,
+      "medidas": 17340
+    },
+    "heapMB": [
+      17,
+      17,
+      19,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 100,
+      "gpu-process": 499,
+      "utility": 125,
+      "renderer": 665
+    },
+    "pageMB": 173,
+    "labels": {
+      "place:city": {
+        "n": 55,
+        "ejemplos": [
+          "Fuzhou",
+          "Changsha",
+          "Nanchang",
+          "Yueyang",
+          "Wuhan",
+          "Hefei"
+        ]
+      },
+      "place:state": {
+        "n": 6,
+        "ejemplos": [
+          "Qinghai Province",
+          "Shanxi Province",
+          "Ningxia Hui Autonomous Region",
+          "Arunachal Pradesh",
+          "Sichuan Province",
+          "Hubei"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 5,
+    "detail": "full",
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 5,
+      "bounds": [
+        87.91,
+        26.22,
+        122.09,
+        42.38
+      ],
+      "view": [
+        83.99,
+        24.11,
+        126.01,
+        44.49
+      ],
+      "corners": [
+        [
+          82.9,
+          45.26
+        ],
+        [
+          127.1,
+          45.26
+        ],
+        [
+          127.1,
+          23.11
+        ],
+        [
+          82.9,
+          23.11
+        ]
+      ],
+      "grid": [
+        1100,
+        675
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 149,
+    "seaCpu": 6.7,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 12.671762553977786,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "mediterraneo-9010aC-oscuro",
+    "ms": 11357,
+    "fases": {
+      "vista": 51,
+      "prep": 52,
+      "quieto": 11031,
+      "captura": 11355,
+      "medidas": 11357
+    },
+    "heapMB": [
+      17,
+      17,
+      17,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 100,
+      "gpu-process": 514,
+      "utility": 130,
+      "renderer": 717
+    },
+    "pageMB": 222,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 5,
+    "detail": "physical",
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 5,
+      "bounds": [
+        2.9,
+        29.54,
+        37.1,
+        45.09
+      ],
+      "view": [
+        -1.02,
+        27.49,
+        41.02,
+        47.14
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 149,
+    "seaCpu": 6.7,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 17.146826136766148,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "costa-9010aC-zoom-oscuro",
+    "ms": 6545,
+    "fases": {
+      "vista": 38,
+      "prep": 38,
+      "quieto": 6222,
+      "captura": 6542,
+      "medidas": 6545
+    },
+    "heapMB": [
+      17,
+      17,
+      17,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 100,
+      "gpu-process": 517,
+      "utility": 130,
+      "renderer": 747
+    },
+    "pageMB": 248,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 9,
+    "detail": "physical",
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 9,
+      "bounds": [
+        1.61,
+        40.78,
+        3.39,
+        41.61
+      ],
+      "view": [
+        0.93,
+        40.2,
+        4.07,
+        42.2
+      ],
+      "corners": [
+        [
+          0.78,
+          42.31
+        ],
+        [
+          4.22,
+          42.31
+        ],
+        [
+          4.22,
+          40.08
+        ],
+        [
+          0.78,
+          40.08
+        ]
+      ],
+      "grid": [
+        1100,
+        949
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 149,
+    "seaCpu": 6.7,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 17.146826136766148,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "globo-2026-oscuro",
+    "ms": 15061,
+    "fases": {
+      "vista": 215,
+      "prep": 215,
+      "quieto": 14563,
+      "captura": 15049,
+      "medidas": 15061
+    },
+    "heapMB": [
+      17,
+      17,
+      19,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 102,
+      "gpu-process": 227,
+      "utility": 93,
+      "renderer": 745
+    },
+    "pageMB": 313,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 1.4,
+    "detail": null,
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": true,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": null,
+    "sea": "visible",
+    "seaTiles": 12,
+    "seaCpu": 12,
+    "proj": "globe",
+    "sphereCover": 0.116,
+    "rueda": null,
+    "lbl": "n/a",
+    "lblFont": null,
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": false,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "africa-2026-lejos-oscuro",
+    "ms": 10688,
+    "fases": {
+      "vista": 27,
+      "prep": 27,
+      "quieto": 10158,
+      "captura": 10680,
+      "medidas": 10688
+    },
+    "heapMB": [
+      17,
+      17,
+      19,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 102,
+      "gpu-process": 287,
+      "utility": 93,
+      "renderer": 716
+    },
+    "pageMB": 100,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 2.2,
+    "detail": null,
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": true,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": null,
+    "sea": "visible",
+    "seaTiles": 41,
+    "seaCpu": 7.7,
+    "proj": "globe",
+    "sphereCover": 0.266,
+    "rueda": null,
+    "lbl": "n/a",
+    "lblFont": null,
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": false,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "africa-2026-cerca-oscuro",
+    "ms": 7903,
+    "fases": {
+      "vista": 58,
+      "prep": 58,
+      "quieto": 7369,
+      "captura": 7898,
+      "medidas": 7903
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 102,
+      "gpu-process": 353,
+      "utility": 94,
+      "renderer": 727
+    },
+    "pageMB": 116,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3.2,
+    "detail": null,
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": true,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": null,
+    "sea": "visible",
+    "seaTiles": 76,
+    "seaCpu": 6.8,
+    "proj": "globe",
+    "sphereCover": 0.689,
+    "rueda": null,
+    "lbl": "n/a",
+    "lblFont": null,
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": false,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "antartida-2026-oscuro",
+    "ms": 13600,
+    "fases": {
+      "vista": 65,
+      "prep": 65,
+      "quieto": 12335,
+      "captura": 13597,
+      "medidas": 13600
+    },
+    "heapMB": [
+      17,
+      17,
+      19,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 102,
+      "gpu-process": 359,
+      "utility": 99,
+      "renderer": 734
+    },
+    "pageMB": 126,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 2,
+    "detail": null,
+    "gap": false,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 2,
+      "bounds": [
+        -180,
+        -90,
+        180,
+        -22.14
+      ],
+      "view": [
+        -180,
+        -84,
+        180,
+        -16.13
+      ],
+      "hidden": "span"
+    },
+    "sea": "visible",
+    "seaTiles": 89,
+    "seaCpu": 6,
+    "proj": "globe",
+    "sphereCover": 0.993,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "artico-2026-oscuro",
+    "ms": 23661,
+    "fases": {
+      "vista": 54,
+      "prep": 54,
+      "quieto": 18852,
+      "captura": 23657,
+      "medidas": 23661
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 102,
+      "gpu-process": 351,
+      "utility": 98,
+      "renderer": 621
+    },
+    "pageMB": 118,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 2,
+    "detail": null,
+    "gap": false,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 2,
+      "bounds": [
+        -180,
+        22.14,
+        180,
+        90
+      ],
+      "view": [
+        -180,
+        16.13,
+        180,
+        84
+      ],
+      "hidden": "span"
+    },
+    "sea": "visible",
+    "seaTiles": 96,
+    "seaCpu": 6,
+    "proj": "globe",
+    "sphereCover": 0.993,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "pangea-250Ma-oscuro",
+    "ms": 6086,
+    "fases": {
+      "vista": 72,
+      "prep": 72,
+      "quieto": 5711,
+      "captura": 6079,
+      "medidas": 6086
+    },
+    "heapMB": [
+      17,
+      17,
+      18,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 102,
+      "gpu-process": 366,
+      "utility": 98,
+      "renderer": 611
+    },
+    "pageMB": 96,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 1.4,
+    "detail": null,
+    "gap": false,
+    "borders": null,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 2,
+      "bounds": [
+        -180,
+        22.14,
+        180,
+        90
+      ],
+      "view": [
+        -180,
+        16.13,
+        180,
+        84
+      ],
+      "hidden": "span"
+    },
+    "sea": "none",
+    "seaTiles": 96,
+    "seaCpu": 6,
+    "proj": "globe",
+    "sphereCover": 0.993,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": false,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "alpes-2026-oscuro",
+    "ms": 13515,
+    "fases": {
+      "vista": 1001,
+      "prep": 1001,
+      "quieto": 13107,
+      "captura": 13442,
+      "medidas": 13515
+    },
+    "heapMB": [
+      17,
+      17,
+      18,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 102,
+      "gpu-process": 382,
+      "utility": 101,
+      "renderer": 769
+    },
+    "pageMB": 121,
+    "labels": {
+      "place:city": {
+        "n": 6,
+        "ejemplos": [
+          "Novara",
+          "Lugano",
+          "Annecy",
+          "Vercelli",
+          "Biella",
+          "Aosta - Aoste"
+        ]
+      },
+      "place:town": {
+        "n": 21,
+        "ejemplos": [
+          "Bellinzona",
+          "Oyonnax",
+          "Thonon-les-Bains",
+          "Martigny",
+          "Domodossola",
+          "Visp"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 8,
+    "detail": "full",
+    "gap": true,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 8,
+      "bounds": [
+        5.4,
+        45.12,
+        9,
+        46.67
+      ],
+      "view": [
+        4.54,
+        44.46,
+        9.86,
+        47.32
+      ],
+      "corners": [
+        [
+          4.29,
+          47.5
+        ],
+        [
+          10.11,
+          47.5
+        ],
+        [
+          10.11,
+          44.28
+        ],
+        [
+          4.29,
+          44.28
+        ]
+      ],
+      "grid": [
+        1100,
+        874
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 105,
+    "seaCpu": 6.3,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "alpes-2026-sin-fronteras-oscuro",
+    "ms": 10022,
+    "fases": {
+      "vista": 34,
+      "prep": 90,
+      "quieto": 9614,
+      "captura": 9975,
+      "medidas": 10022
+    },
+    "heapMB": [
+      17,
+      17,
+      18,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 102,
+      "gpu-process": 381,
+      "utility": 101,
+      "renderer": 777
+    },
+    "pageMB": 136,
+    "labels": {
+      "mountain_peak:peak": {
+        "n": 41,
+        "ejemplos": [
+          "Mont Chavet",
+          "Le Noirmont",
+          "Grand Cunay",
+          "Crêt de la Goutte",
+          "Le Reculet",
+          "Vanil Blanc"
+        ]
+      },
+      "water_name:lake": {
+        "n": 1,
+        "ejemplos": [
+          "Le Léman"
+        ]
+      },
+      "waterway:river": {
+        "n": 1,
+        "ejemplos": [
+          "Le Rhône"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 8,
+    "detail": "full",
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": false,
+    "off": true,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 8,
+      "bounds": [
+        5.4,
+        45.12,
+        9,
+        46.67
+      ],
+      "view": [
+        4.54,
+        44.46,
+        9.86,
+        47.32
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 105,
+    "seaCpu": 6.3,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 4,
+    "resKm": null,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "mediterraneo-2026-oscuro",
+    "ms": 20276,
+    "fases": {
+      "vista": 62,
+      "prep": 62,
+      "quieto": 19380,
+      "captura": 20151,
+      "medidas": 20276
+    },
+    "heapMB": [
+      17,
+      17,
+      18,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 100,
+      "gpu-process": 324,
+      "utility": 106,
+      "renderer": 781
+    },
+    "pageMB": 160,
+    "labels": {
+      "place:city": {
+        "n": 29,
+        "ejemplos": [
+          "Tiranë",
+          "Algiers",
+          "Tunis",
+          "Tripoli",
+          "Toulouse",
+          "Burgas"
+        ]
+      },
+      "place:state": {
+        "n": 13,
+        "ejemplos": [
+          "Catalunya",
+          "Molise",
+          "Abruzzo",
+          "Sardigna/Sardegna",
+          "Epirus",
+          "Az Zawiyah"
+        ]
+      },
+      "water_name:sea": {
+        "n": 4,
+        "ejemplos": [
+          "Mar Ligure / Mer Ligure",
+          "Jadransko more / Mare Adriatico / Deti Adriatik",
+          "Mediterranean Sea",
+          "Mar Tirreno / Mer Tyrrhénienne"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 5.2,
+    "detail": "full",
+    "gap": true,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 5.2,
+      "bounds": [
+        0.54,
+        30.84,
+        29.46,
+        44.15
+      ],
+      "view": [
+        -2.85,
+        29,
+        32.85,
+        45.98
+      ],
+      "corners": [
+        [
+          -3.08,
+          46.14
+        ],
+        [
+          33.08,
+          46.14
+        ],
+        [
+          33.08,
+          28.81
+        ],
+        [
+          -3.08,
+          28.81
+        ]
+      ],
+      "grid": [
+        1100,
+        671
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 22,
+    "seaCpu": 10.5,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "mediterraneo-2026-sin-fronteras-oscuro",
+    "ms": 7783,
+    "fases": {
+      "vista": 37,
+      "prep": 99,
+      "quieto": 7299,
+      "captura": 7701,
+      "medidas": 7783
+    },
+    "heapMB": [
+      17,
+      17,
+      18,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 100,
+      "gpu-process": 340,
+      "utility": 106,
+      "renderer": 766
+    },
+    "pageMB": 119,
+    "labels": {
+      "water_name:sea": {
+        "n": 5,
+        "ejemplos": [
+          "Mar Ligure / Mer Ligure",
+          "Jadransko more / Mare Adriatico / Deti Adriatik",
+          "Mediterranean Sea",
+          "Mar Tirreno / Mer Tyrrhénienne",
+          "Sea of Crete"
+        ]
+      },
+      "water_name:bay": {
+        "n": 1,
+        "ejemplos": [
+          "Gulf of Gabès"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 5.2,
+    "detail": "full",
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": false,
+    "off": true,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 5.2,
+      "bounds": [
+        0.54,
+        30.84,
+        29.46,
+        44.15
+      ],
+      "view": [
+        -2.85,
+        29,
+        32.85,
+        45.98
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 22,
+    "seaCpu": 10.5,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 4,
+    "resKm": null,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "islandia-2026-sin-fronteras-oscuro",
+    "ms": 7518,
+    "fases": {
+      "vista": 79,
+      "prep": 449,
+      "quieto": 7135,
+      "captura": 7501,
+      "medidas": 7518
+    },
+    "heapMB": [
+      17,
+      17,
+      18,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 100,
+      "gpu-process": 377,
+      "utility": 106,
+      "renderer": 780
+    },
+    "pageMB": 113,
+    "labels": {},
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 6.2,
+    "detail": "full",
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": false,
+    "off": true,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 6.2,
+      "bounds": [
+        -25.62,
+        63.13,
+        -12.38,
+        66.53
+      ],
+      "view": [
+        -27.44,
+        62.29,
+        -10.56,
+        67.37
+      ],
+      "corners": [
+        [
+          -27.86,
+          67.53
+        ],
+        [
+          -10.14,
+          67.53
+        ],
+        [
+          -10.14,
+          62.09
+        ],
+        [
+          -27.86,
+          62.09
+        ]
+      ],
+      "grid": [
+        1100,
+        797
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 22,
+    "seaCpu": 10.5,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 4,
+    "resKm": null,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "carreteras-roma-2026-oscuro",
+    "ms": 10842,
+    "fases": {
+      "vista": 61,
+      "prep": 653,
+      "quieto": 9997,
+      "captura": 10758,
+      "medidas": 10842
+    },
+    "heapMB": [
+      17,
+      17,
+      19,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 100,
+      "gpu-process": 369,
+      "utility": 107,
+      "renderer": 806
+    },
+    "pageMB": 129,
+    "labels": {
+      "place:town": {
+        "n": 3,
+        "ejemplos": [
+          "Frascati",
+          "Tivoli Terme",
+          "Fonte Nuova"
+        ]
+      },
+      "place:village": {
+        "n": 30,
+        "ejemplos": [
+          "Castel di Guido",
+          "Monte Porzio Catone",
+          "Finocchio",
+          "Prato Fiorito",
+          "Castelverde",
+          "Marco Simone"
+        ]
+      },
+      "transportation_name:motorway": {
+        "n": 4,
+        "ejemplos": [
+          "Strada dei Parchi",
+          "Grande Raccordo Anulare",
+          "Autostrada Roma - aeroporto di Fiumicino",
+          "Diramazione Roma Sud"
+        ]
+      },
+      "transportation_name:trunk": {
+        "n": 2,
+        "ejemplos": [
+          "Via Cassia Veientana",
+          "Via Aurelia"
+        ]
+      },
+      "waterway:river": {
+        "n": 1,
+        "ejemplos": [
+          "Tevere"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": true,
+      "capas": 67,
+      "visibles": 67,
+      "dibujados": 524
+    },
+    "z": 11,
+    "detail": "full",
+    "gap": true,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 11,
+      "bounds": [
+        12.27,
+        41.8,
+        12.71,
+        42
+      ],
+      "view": [
+        11.73,
+        41.28,
+        13.25,
+        42.52
+      ],
+      "corners": [
+        [
+          11.65,
+          42.58
+        ],
+        [
+          13.33,
+          42.58
+        ],
+        [
+          13.33,
+          41.22
+        ],
+        [
+          11.65,
+          41.22
+        ]
+      ],
+      "grid": [
+        1013,
+        1100
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 22,
+    "seaCpu": 10.5,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "carreteras-alpes-2026-sin-fronteras-oscuro",
+    "ms": 11711,
+    "fases": {
+      "vista": 71,
+      "prep": 551,
+      "quieto": 11187,
+      "captura": 11615,
+      "medidas": 11711
+    },
+    "heapMB": [
+      17,
+      17,
+      19,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 100,
+      "gpu-process": 379,
+      "utility": 110,
+      "renderer": 847
+    },
+    "pageMB": 158,
+    "labels": {
+      "mountain_peak:peak": {
+        "n": 56,
+        "ejemplos": [
+          "Pointe des Brasses",
+          "Mont Forchat",
+          "Pointe de Miribel",
+          "Le Môle",
+          "Pointe de Nyon",
+          "Aiguille de Criou"
+        ]
+      },
+      "transportation_name:motorway": {
+        "n": 3,
+        "ejemplos": [
+          "(sin nombre)",
+          "Autostrada della Valle d'Aosta - Autoroute de la Vallée d'Aoste",
+          "Autostrada della Valle d'Aosta"
+        ]
+      },
+      "transportation_name:trunk": {
+        "n": 3,
+        "ejemplos": [
+          "(sin nombre)",
+          "La Route Blanche",
+          "Tunnel du Mont Blanc"
+        ]
+      },
+      "transportation_name:motorway_construction": {
+        "n": 1,
+        "ejemplos": [
+          "(sin nombre)"
+        ]
+      },
+      "waterway:river": {
+        "n": 1,
+        "ejemplos": [
+          "Le Rhône"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": true,
+      "capas": 67,
+      "visibles": 67,
+      "dibujados": 398
+    },
+    "z": 9,
+    "detail": "full",
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": false,
+    "off": true,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 9,
+      "bounds": [
+        6.31,
+        45.51,
+        8.09,
+        46.28
+      ],
+      "view": [
+        5.63,
+        44.94,
+        8.77,
+        46.86
+      ],
+      "corners": [
+        [
+          5.48,
+          46.97
+        ],
+        [
+          8.92,
+          46.97
+        ],
+        [
+          8.92,
+          44.82
+        ],
+        [
+          5.48,
+          44.82
+        ]
+      ],
+      "grid": [
+        1100,
+        983
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 22,
+    "seaCpu": 10.5,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 4,
+    "resKm": null,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "iconos-europa-1939-oscuro",
+    "ms": 14808,
+    "fases": {
+      "vista": 216,
+      "sucesos": 2365,
+      "prep": 3865,
+      "quieto": 7430,
+      "captura": 14776,
+      "medidas": 14808
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 100,
+      "gpu-process": 426,
+      "utility": 113,
+      "renderer": 855
+    },
+    "pageMB": 164,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "eventos": {
+      "dibujados": 15,
+      "iconos": 15,
+      "por": {
+        "event": 2,
+        "birth": 3,
+        "death": 5,
+        "publication": 1,
+        "union": 1,
+        "discovery": 2,
+        "tank": 1
+      },
+      "capas": "events-dot:si events-pulse:si events-icon-bob:si events-icon-shake:si events-circle:si",
+      "animacion": false
+    },
+    "z": 4,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -27.48,
+        32.81,
+        57.48,
+        61.78
+      ],
+      "view": [
+        -36.47,
+        29.41,
+        66.47,
+        65.18
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 52,
+    "seaCpu": 7.6,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "iconos-europa-1805-oscuro",
+    "ms": 14528,
+    "fases": {
+      "vista": 44,
+      "sucesos": 4195,
+      "prep": 5696,
+      "quieto": 13007,
+      "captura": 14490,
+      "medidas": 14528
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 100,
+      "gpu-process": 442,
+      "utility": 116,
+      "renderer": 844
+    },
+    "pageMB": 271,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "eventos": {
+      "dibujados": 11,
+      "iconos": 11,
+      "por": {
+        "birth": 5,
+        "death": 2,
+        "publication": 1,
+        "musket": 3
+      },
+      "capas": "events-dot:si events-pulse:si events-icon-bob:si events-icon-shake:si events-circle:si",
+      "animacion": false
+    },
+    "z": 4.5,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.5,
+      "bounds": [
+        -16.43,
+        36.9,
+        36.43,
+        56.56
+      ],
+      "view": [
+        -22.21,
+        34.43,
+        42.21,
+        59.03
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 74,
+    "seaCpu": 6.8,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 14.476799411042863,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "iconos-inglaterra-1066-oscuro",
+    "ms": 10819,
+    "fases": {
+      "vista": 260,
+      "sucesos": 1796,
+      "prep": 3297,
+      "quieto": 10285,
+      "captura": 10799,
+      "medidas": 10818
+    },
+    "heapMB": [
+      17,
+      17,
+      18,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 100,
+      "gpu-process": 442,
+      "utility": 119,
+      "renderer": 874
+    },
+    "pageMB": 294,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "eventos": {
+      "dibujados": 5,
+      "iconos": 5,
+      "por": {
+        "death": 1,
+        "birth": 1,
+        "sword": 3
+      },
+      "capas": "events-dot:si events-pulse:si events-icon-bob:si events-icon-shake:si events-circle:si",
+      "animacion": false
+    },
+    "z": 5,
+    "detail": "physical",
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 5,
+      "bounds": [
+        -18.03,
+        44.24,
+        16.03,
+        56.63
+      ],
+      "view": [
+        -21.94,
+        42.5,
+        19.94,
+        58.37
+      ],
+      "corners": [
+        [
+          -23.35,
+          59.1
+        ],
+        [
+          21.35,
+          59.1
+        ],
+        [
+          21.35,
+          41.45
+        ],
+        [
+          -23.35,
+          41.45
+        ]
+      ],
+      "grid": [
+        1100,
+        691
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 79,
+    "seaCpu": 6.9,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 14.77403996118104,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "ventana-europa-1936-1-ano-s-oscuro",
+    "ms": 43786,
+    "fases": {
+      "vista": 69,
+      "sucesos": 5120,
+      "quieto": 38953,
+      "captura": 43738,
+      "medidas": 43786
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 101,
+      "gpu-process": 311,
+      "utility": 98,
+      "renderer": 544
+    },
+    "pageMB": 158,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "eventos": {
+      "dibujados": 15,
+      "iconos": 15,
+      "por": {
+        "death": 8,
+        "discovery": 1,
+        "event": 2,
+        "birth": 3,
+        "sport": 1
+      },
+      "capas": "events-dot:si events-pulse:si events-icon-bob:si events-icon-shake:si events-circle:si",
+      "animacion": false
+    },
+    "ventana": {
+      "avanzoAnios": 27.63,
+      "tasaFinal": 1,
+      "ventana": {
+        "pastDays": 2189.656166638468,
+        "futureDays": 72.98853888794896,
+        "flowing": true
+      },
+      "dibujados": 49,
+      "impMin": 0.78,
+      "niveles": [
+        0.32,
+        0.55,
+        0.8,
+        1
+      ]
+    },
+    "z": 4,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -27.48,
+        32.81,
+        57.48,
+        61.78
+      ],
+      "view": [
+        -36.47,
+        29.41,
+        66.47,
+        65.18
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 30,
+    "seaCpu": 10.2,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 17.55541462476974,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "tipos-sin-personas-europa-1939-oscuro",
+    "ms": 9929,
+    "fases": {
+      "vista": 29,
+      "sucesos": 221,
+      "prep": 1749,
+      "quieto": 7922,
+      "captura": 9885,
+      "medidas": 9929
+    },
+    "heapMB": [
+      17,
+      17,
+      19,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 101,
+      "gpu-process": 328,
+      "utility": 98,
+      "renderer": 558
+    },
+    "pageMB": 179,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "eventos": {
+      "dibujados": 4,
+      "iconos": 4,
+      "por": {
+        "publication": 1,
+        "event": 1,
+        "treaty": 1,
+        "discovery": 1
+      },
+      "capas": "events-dot:si events-pulse:si events-icon-bob:si events-icon-shake:si events-circle:si",
+      "animacion": false
+    },
+    "tipos": {
+      "mascara": 384,
+      "casilleros": 14,
+      "marcados": 12
+    },
+    "z": 4,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -27.48,
+        32.81,
+        57.48,
+        61.78
+      ],
+      "view": [
+        -36.47,
+        29.41,
+        66.47,
+        65.18
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 30,
+    "seaCpu": 10.2,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "barrido-europa-1936-10-anos-oscuro",
+    "ms": 23591,
+    "fases": {
+      "vista": 98,
+      "sucesos": 163,
+      "prep": 14749,
+      "quieto": 21922,
+      "captura": 23551,
+      "medidas": 23591
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 101,
+      "gpu-process": 327,
+      "utility": 98,
+      "renderer": 499
+    },
+    "pageMB": 105,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "eventos": {
+      "dibujados": 13,
+      "iconos": 13,
+      "por": {
+        "birth": 7,
+        "death": 4,
+        "publication": 1,
+        "tank": 1
+      },
+      "capas": "events-dot:si events-pulse:si events-icon-bob:si events-icon-shake:si events-circle:si",
+      "animacion": false
+    },
+    "barrido": {
+      "ini": {
+        "jd0": 2428373.5484722224,
+        "activo": true,
+        "destino": 2432025.5484722224,
+        "anioIni": 1936
+      },
+      "medio": {
+        "jd": 2429908.5484722224,
+        "activo": true,
+        "mostrados": 44,
+        "ventana": {
+          "pastDays": 1460.8000000000002,
+          "futureDays": 182.60000000000002,
+          "flowing": true
+        },
+        "anio": 1940,
+        "toasts": 0
+      },
+      "fin": {
+        "jd": 2432025.5484722224,
+        "activo": false,
+        "anio": 1946,
+        "mostrados": 13,
+        "ventana": {
+          "pastDays": 365,
+          "futureDays": 0,
+          "flowing": false
+        }
+      },
+      "llegoExacto": true
+    },
+    "z": 4,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -27.48,
+        32.81,
+        57.48,
+        61.78
+      ],
+      "view": [
+        -36.47,
+        29.41,
+        66.47,
+        65.18
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 30,
+    "seaCpu": 10.2,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 16.723882435966203,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "pirineos-2026-claro",
+    "ms": 17961,
+    "fases": {
+      "vista": 125,
+      "prep": 125,
+      "quieto": 17500,
+      "captura": 17936,
+      "medidas": 17961
+    },
+    "heapMB": [
+      17,
+      17,
+      18,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 101,
+      "gpu-process": 336,
+      "utility": 103,
+      "renderer": 927
+    },
+    "pageMB": 387,
+    "labels": {
+      "place:town": {
+        "n": 1,
+        "ejemplos": [
+          "Elizondo"
+        ]
+      },
+      "place:village": {
+        "n": 19,
+        "ejemplos": [
+          "Urepel",
+          "Aldudes",
+          "Luzaide / Valcarlos",
+          "Arnéguy",
+          "Banca",
+          "Estérençuby"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 11,
+    "detail": "full",
+    "gap": true,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 11,
+      "bounds": [
+        -1.57,
+        42.95,
+        -1.13,
+        43.15
+      ],
+      "view": [
+        -2.11,
+        42.43,
+        -0.59,
+        43.67
+      ],
+      "corners": [
+        [
+          -2.19,
+          43.73
+        ],
+        [
+          -0.51,
+          43.73
+        ],
+        [
+          -0.51,
+          42.37
+        ],
+        [
+          -2.19,
+          42.37
+        ]
+      ],
+      "grid": [
+        1000,
+        1100
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 34,
+    "seaCpu": 10.5,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "europa-1606-claro",
+    "ms": 11027,
+    "fases": {
+      "vista": 84,
+      "prep": 84,
+      "quieto": 10098,
+      "captura": 11010,
+      "medidas": 11027
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 101,
+      "gpu-process": 375,
+      "utility": 111,
+      "renderer": 956
+    },
+    "pageMB": 214,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3.3,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3.3,
+      "bounds": [
+        -80.52,
+        3.69,
+        100.52,
+        68.81
+      ],
+      "view": [
+        -80.52,
+        3.69,
+        100.52,
+        74.74
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 70,
+    "seaCpu": 7.9,
+    "proj": "globe",
+    "sphereCover": 0.982,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 15.489971096637515,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "leyenda-tableta-1939-claro",
+    "ms": 17753,
+    "fases": {
+      "vista": 954,
+      "prep": 9093,
+      "quieto": 12760,
+      "captura": 17745,
+      "medidas": 17753
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 101,
+      "gpu-process": 428,
+      "utility": 112,
+      "renderer": 1002
+    },
+    "pageMB": 265,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.2,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.2,
+      "bounds": [
+        -14,
+        30.21,
+        38,
+        64.26
+      ],
+      "view": [
+        -19.69,
+        26.3,
+        43.69,
+        68.17
+      ],
+      "corners": [
+        [
+          -21.02,
+          68.66
+        ],
+        [
+          45.02,
+          68.66
+        ],
+        [
+          45.02,
+          25.11
+        ],
+        [
+          -21.02,
+          25.11
+        ]
+      ],
+      "grid": [
+        1043,
+        1100
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 100,
+    "seaCpu": 6.5,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 547,
+      "f": 177,
+      "filas": 89,
+      "elegido": "wd.q625149.built",
+      "tomada": true,
+      "paises": 62,
+      "ms": 30
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "leyenda-movil-1939-claro",
+    "ms": 11042,
+    "fases": {
+      "vista": 1016,
+      "prep": 3575,
+      "quieto": 8662,
+      "captura": 11035,
+      "medidas": 11042
+    },
+    "heapMB": [
+      17,
+      17,
+      18,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 101,
+      "gpu-process": 388,
+      "utility": 111,
+      "renderer": 1023
+    },
+    "pageMB": 286,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3.6,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3.6,
+      "bounds": [
+        -7.27,
+        29.72,
+        31.27,
+        65.53
+      ],
+      "view": [
+        -11.62,
+        25.63,
+        35.62,
+        69.62
+      ],
+      "corners": [
+        [
+          -12.96,
+          70.07
+        ],
+        [
+          36.96,
+          70.07
+        ],
+        [
+          36.96,
+          24.43
+        ],
+        [
+          -12.96,
+          24.43
+        ]
+      ],
+      "grid": [
+        365,
+        543
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 100,
+    "seaCpu": 6.5,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 547,
+      "f": 172,
+      "filas": 65,
+      "elegido": "wd.q180212.built",
+      "tomada": true,
+      "paises": 62,
+      "ms": 16
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "leyenda-escritorio-1879-claro",
+    "ms": 14465,
+    "fases": {
+      "vista": 470,
+      "prep": 6539,
+      "quieto": 10334,
+      "captura": 14461,
+      "medidas": 14465
+    },
+    "heapMB": [
+      17,
+      17,
+      19,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 101,
+      "gpu-process": 436,
+      "utility": 114,
+      "renderer": 1025
+    },
+    "pageMB": 212,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 1.6,
+    "detail": null,
+    "gap": false,
+    "cut": true,
+    "far": true,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3.6,
+      "bounds": [
+        -56.57,
+        17.85,
+        80.57,
+        64.54
+      ],
+      "view": [
+        -70.78,
+        12.68,
+        94.78,
+        69.71
+      ],
+      "corners": [
+        [
+          -71.97,
+          70.12
+        ],
+        [
+          95.97,
+          70.12
+        ],
+        [
+          95.97,
+          11.51
+        ],
+        [
+          -71.97,
+          11.51
+        ]
+      ],
+      "grid": [
+        1100,
+        578
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 134,
+    "seaCpu": 5.9,
+    "proj": "globe",
+    "sphereCover": 0.169,
+    "rueda": {
+      "n": 82,
+      "f": 37,
+      "filas": 54,
+      "elegido": "wd.q10285.built",
+      "tomada": true,
+      "paises": 5,
+      "ms": 28
+    },
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 14.470740711778168,
+    "btn": false,
+    "status": "×"
+  },
+  {
+    "name": "leyenda-tableta-1939-mapa-claro",
+    "ms": 18367,
+    "fases": {
+      "vista": 878,
+      "prep": 6310,
+      "quieto": 17196,
+      "captura": 18362,
+      "medidas": 18367
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 100,
+      "gpu-process": 303,
+      "utility": 98,
+      "renderer": 415
+    },
+    "pageMB": 109,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.2,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.2,
+      "bounds": [
+        -14,
+        30.21,
+        38,
+        64.26
+      ],
+      "view": [
+        -19.69,
+        26.3,
+        43.69,
+        68.17
+      ],
+      "corners": [
+        [
+          -21.02,
+          68.66
+        ],
+        [
+          45.02,
+          68.66
+        ],
+        [
+          45.02,
+          25.11
+        ],
+        [
+          -21.02,
+          25.11
+        ]
+      ],
+      "grid": [
+        1043,
+        1100
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 27,
+    "seaCpu": 11.3,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 552,
+      "f": 58,
+      "filas": 84,
+      "elegido": "wd.q593311.built",
+      "tomada": true,
+      "paises": 64,
+      "ms": 22
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "leyenda-tableta-1939-lista-claro",
+    "ms": 18269,
+    "fases": {
+      "vista": 4472,
+      "prep": 7221,
+      "quieto": 12560,
+      "captura": 18264,
+      "medidas": 18269
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 100,
+      "gpu-process": 329,
+      "utility": 99,
+      "renderer": 419
+    },
+    "pageMB": 99,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.2,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.2,
+      "bounds": [
+        -14,
+        30.21,
+        38,
+        64.26
+      ],
+      "view": [
+        -19.69,
+        26.3,
+        43.69,
+        68.17
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 27,
+    "seaCpu": 11.3,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 552,
+      "f": 241,
+      "filas": 100,
+      "elegido": "wd.q9215.death",
+      "tomada": true,
+      "paises": 64,
+      "ms": 14
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "leyenda-movil-1964-rueda-claro",
+    "ms": 17456,
+    "fases": {
+      "vista": 1182,
+      "prep": 13573,
+      "quieto": 17084,
+      "captura": 17453,
+      "medidas": 17456
+    },
+    "heapMB": [
+      17,
+      17,
+      18,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 100,
+      "gpu-process": 286,
+      "utility": 100,
+      "renderer": 428
+    },
+    "pageMB": 140,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.364547125409994,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.36,
+      "bounds": [
+        -3.91,
+        32.03,
+        14.4,
+        54.5
+      ],
+      "view": [
+        -6.25,
+        29.28,
+        16.73,
+        57.25
+      ],
+      "corners": [
+        [
+          -7.39,
+          57.86
+        ],
+        [
+          17.88,
+          57.86
+        ],
+        [
+          17.88,
+          28.27
+        ],
+        [
+          -7.39,
+          28.27
+        ]
+      ],
+      "grid": [
+        272,
+        449
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 27,
+    "seaCpu": 11.3,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 632,
+      "f": 111,
+      "filas": 69,
+      "elegido": "wd.q651190.built",
+      "tomada": true,
+      "paises": 72,
+      "ms": 14
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 17.55541462476974,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "leyenda-movil-1964-rueda-lista-claro",
+    "ms": 15637,
+    "fases": {
+      "vista": 960,
+      "prep": 11795,
+      "quieto": 15298,
+      "captura": 15633,
+      "medidas": 15637
+    },
+    "heapMB": [
+      17,
+      17,
+      18,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 100,
+      "gpu-process": 290,
+      "utility": 99,
+      "renderer": 421
+    },
+    "pageMB": 107,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.271241326238948,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.27,
+      "bounds": [
+        -7.67,
+        35.67,
+        12.47,
+        58.17
+      ],
+      "view": [
+        -10.18,
+        32.93,
+        14.98,
+        60.92
+      ],
+      "corners": [
+        [
+          -11.44,
+          61.53
+        ],
+        [
+          16.24,
+          61.53
+        ],
+        [
+          16.24,
+          31.86
+        ],
+        [
+          -11.44,
+          31.86
+        ]
+      ],
+      "grid": [
+        285,
+        461
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 27,
+    "seaCpu": 11.3,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 632,
+      "f": 107,
+      "filas": 67,
+      "elegido": "wd.q207985.built",
+      "tomada": true,
+      "paises": 72,
+      "ms": 15
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 17.55541462476974,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "leyenda-escritorio-1939-rueda-lista-claro",
+    "ms": 25401,
+    "fases": {
+      "vista": 305,
+      "prep": 21313,
+      "quieto": 24818,
+      "captura": 25393,
+      "medidas": 25401
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 100,
+      "gpu-process": 350,
+      "utility": 99,
+      "renderer": 458
+    },
+    "pageMB": 119,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.126916681600136,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.13,
+      "bounds": [
+        -32.23,
+        35.57,
+        42.45,
+        61.13
+      ],
+      "view": [
+        -40.19,
+        32.52,
+        50.42,
+        64.18
+      ],
+      "corners": [
+        [
+          -41.55,
+          64.77
+        ],
+        [
+          51.77,
+          64.77
+        ],
+        [
+          51.77,
+          31.37
+        ],
+        [
+          -41.55,
+          31.37
+        ]
+      ],
+      "grid": [
+        1100,
+        622
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 36,
+    "seaCpu": 12.4,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": {
+      "n": 506,
+      "f": 194,
+      "filas": 33,
+      "elegido": "wd.q172851.built",
+      "tomada": true,
+      "paises": 59,
+      "ms": 35
+    },
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "costa-natural-iberia-1924-claro",
+    "ms": 10683,
+    "fases": {
+      "vista": 156,
+      "prep": 156,
+      "quieto": 9053,
+      "captura": 10669,
+      "medidas": 10683
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 100,
+      "gpu-process": 343,
+      "utility": 100,
+      "renderer": 485
+    },
+    "pageMB": 161,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.3,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.3,
+      "bounds": [
+        -29.56,
+        25.11,
+        35.56,
+        51.8
+      ],
+      "view": [
+        -36.57,
+        21.94,
+        42.57,
+        54.97
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 38,
+    "seaCpu": 12.4,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 13.839389755643003,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "costa-natural-valencia-1924-claro",
+    "ms": 11058,
+    "fases": {
+      "vista": 64,
+      "prep": 64,
+      "quieto": 9109,
+      "captura": 11055,
+      "medidas": 11058
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 100,
+      "gpu-process": 345,
+      "utility": 101,
+      "renderer": 480
+    },
+    "pageMB": 132,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.55,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.55,
+      "bounds": [
+        -24.05,
+        27.31,
+        27.05,
+        49.16
+      ],
+      "view": [
+        -29.66,
+        24.63,
+        32.66,
+        51.85
+      ],
+      "corners": [
+        [
+          -30.8,
+          52.55
+        ],
+        [
+          33.8,
+          52.55
+        ],
+        [
+          33.8,
+          23.58
+        ],
+        [
+          -30.8,
+          23.58
+        ]
+      ],
+      "grid": [
+        1100,
+        642
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 68,
+    "seaCpu": 11.2,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 13.839389755643003,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "costa-2011-iberia-ancho-claro",
+    "ms": 31616,
+    "fases": {
+      "vista": 913,
+      "prep": 913,
+      "quieto": 24044,
+      "captura": 31613,
+      "medidas": 31616
+    },
+    "heapMB": [
+      17,
+      17,
+      22,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 100,
+      "gpu-process": 429,
+      "utility": 102,
+      "renderer": 418
+    },
+    "pageMB": 129,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4.45,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.45,
+      "bounds": [
+        -50.49,
+        18.59,
+        53.49,
+        53.04
+      ],
+      "view": [
+        -61.39,
+        14.64,
+        64.39,
+        56.99
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 88,
+    "seaCpu": 9.9,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 12.671762553977786,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "costa-2011-bering-oeste-claro",
+    "ms": 19270,
+    "fases": {
+      "vista": 961,
+      "prep": 961,
+      "quieto": 17615,
+      "captura": 19253,
+      "medidas": 19270
+    },
+    "heapMB": [
+      17,
+      17,
+      22,
+      17
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 99,
+      "gpu-process": 337,
+      "utility": 99,
+      "renderer": 399
+    },
+    "pageMB": 85,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3.2,
+    "detail": null,
+    "gap": false,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3.2,
+      "bounds": [
+        80.68,
+        16.8,
+        273.52,
+        80.34
+      ],
+      "view": [
+        73.42,
+        16.8,
+        280.78,
+        84
+      ],
+      "hidden": "span"
+    },
+    "sea": "visible",
+    "seaTiles": 42,
+    "seaCpu": 3.8,
+    "proj": "globe",
+    "sphereCover": 0.88,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 12.671762553977786,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "costa-2011-bering-este-claro",
+    "ms": 13944,
+    "fases": {
+      "vista": 873,
+      "prep": 873,
+      "quieto": 9259,
+      "captura": 13941,
+      "medidas": 13944
+    },
+    "heapMB": [
+      17,
+      17,
+      21,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 99,
+      "gpu-process": 358,
+      "utility": 99,
+      "renderer": 372
+    },
+    "pageMB": 91,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3.2,
+    "detail": null,
+    "gap": false,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3.2,
+      "bounds": [
+        -273.72,
+        16.8,
+        -80.88,
+        80.34
+      ],
+      "view": [
+        -280.98,
+        16.8,
+        -73.62,
+        84
+      ],
+      "hidden": "span"
+    },
+    "sea": "visible",
+    "seaTiles": 45,
+    "seaCpu": 4.4,
+    "proj": "globe",
+    "sphereCover": 0.88,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 12.671762553977786,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "costa-2021-artico-ipad-claro",
+    "ms": 15169,
+    "fases": {
+      "vista": 1225,
+      "prep": 1225,
+      "quieto": 14461,
+      "captura": 15165,
+      "medidas": 15169
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 99,
+      "gpu-process": 364,
+      "utility": 103,
+      "renderer": 862
+    },
+    "pageMB": 362,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3.9,
+    "detail": null,
+    "gap": true,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3.9,
+      "bounds": [
+        123.57,
+        62.05,
+        191.43,
+        80.05
+      ],
+      "view": [
+        116.29,
+        59.75,
+        198.71,
+        82.35
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 66,
+    "seaCpu": 5,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "estrecho-2026-claro",
+    "ms": 14296,
+    "fases": {
+      "vista": 298,
+      "prep": 298,
+      "quieto": 13916,
+      "captura": 14243,
+      "medidas": 14296
+    },
+    "heapMB": [
+      17,
+      17,
+      18,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 99,
+      "gpu-process": 392,
+      "utility": 104,
+      "renderer": 845
+    },
+    "pageMB": 151,
+    "labels": {
+      "place:city": {
+        "n": 8,
+        "ejemplos": [
+          "Jerez de la Frontera",
+          "Asilah",
+          "Tangier",
+          "Tétouan",
+          "Marbella",
+          "Fuengirola"
+        ]
+      },
+      "place:town": {
+        "n": 13,
+        "ejemplos": [
+          "Rota",
+          "Sanlúcar de Barrameda",
+          "Torremolinos",
+          "Ubrique",
+          "Ronda",
+          "Nerja"
+        ]
+      },
+      "water_name:bay": {
+        "n": 1,
+        "ejemplos": [
+          "Golfo de Cádiz"
+        ]
+      },
+      "water_name:sea": {
+        "n": 1,
+        "ejemplos": [
+          "Alboran Sea"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 8,
+    "detail": "full",
+    "gap": true,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 8,
+      "bounds": [
+        -7.39,
+        35.09,
+        -3.81,
+        36.89
+      ],
+      "view": [
+        -8.25,
+        34.41,
+        -2.95,
+        37.57
+      ],
+      "corners": [
+        [
+          -8.48,
+          37.75
+        ],
+        [
+          -2.72,
+          37.75
+        ],
+        [
+          -2.72,
+          34.23
+        ],
+        [
+          -8.48,
+          34.23
+        ]
+      ],
+      "grid": [
+        1100,
+        833
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 78,
+    "seaCpu": 5.8,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "europa-1945-lejos-claro",
+    "ms": 12998,
+    "fases": {
+      "vista": 142,
+      "prep": 142,
+      "quieto": 11621,
+      "captura": 12987,
+      "medidas": 12998
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 99,
+      "gpu-process": 450,
+      "utility": 113,
+      "renderer": 961
+    },
+    "pageMB": 224,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3,
+    "detail": null,
+    "gap": false,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 3,
+      "bounds": [
+        -83.04,
+        2.75,
+        107.04,
+        75.23
+      ],
+      "view": [
+        -89,
+        2.75,
+        113,
+        82.09
+      ],
+      "hidden": "span"
+    },
+    "sea": "visible",
+    "seaTiles": 113,
+    "seaCpu": 5.8,
+    "proj": "globe",
+    "sphereCover": 0.894,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 16.723882435966203,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "europa-1945-claro",
+    "ms": 12141,
+    "fases": {
+      "vista": 55,
+      "prep": 55,
+      "quieto": 9982,
+      "captura": 12137,
+      "medidas": 12141
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 99,
+      "gpu-process": 472,
+      "utility": 113,
+      "renderer": 871
+    },
+    "pageMB": 211,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -30.48,
+        32.81,
+        54.48,
+        61.78
+      ],
+      "view": [
+        -39.47,
+        29.41,
+        63.47,
+        65.18
+      ],
+      "corners": [
+        [
+          -40.8,
+          65.73
+        ],
+        [
+          64.8,
+          65.73
+        ],
+        [
+          64.8,
+          28.25
+        ],
+        [
+          -40.8,
+          28.25
+        ]
+      ],
+      "grid": [
+        1100,
+        611
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 143,
+    "seaCpu": 6,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 16.723882435966203,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "europa-1945-oculto-claro",
+    "ms": 8760,
+    "fases": {
+      "vista": 36,
+      "prep": 68,
+      "quieto": 7012,
+      "captura": 8751,
+      "medidas": 8760
+    },
+    "heapMB": [
+      17,
+      17,
+      21,
+      17
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 99,
+      "gpu-process": 478,
+      "utility": 113,
+      "renderer": 875
+    },
+    "pageMB": 211,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 4,
+    "detail": null,
+    "gap": false,
+    "cut": true,
+    "far": false,
+    "off": true,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -30.48,
+        32.81,
+        54.48,
+        61.78
+      ],
+      "view": [
+        -39.47,
+        29.41,
+        63.47,
+        65.18
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 143,
+    "seaCpu": 6,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 16.723882435966203,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "asia-2010-globo-claro",
+    "ms": 9075,
+    "fases": {
+      "vista": 993,
+      "prep": 993,
+      "quieto": 8571,
+      "captura": 9072,
+      "medidas": 9075
+    },
+    "heapMB": [
+      17,
+      17,
+      20,
+      17
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 99,
+      "gpu-process": 481,
+      "utility": 114,
+      "renderer": 905
+    },
+    "pageMB": 259,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 2.2,
+    "detail": null,
+    "gap": false,
+    "cut": true,
+    "far": true,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -30.48,
+        32.81,
+        54.48,
+        61.78
+      ],
+      "view": [
+        -39.47,
+        29.41,
+        63.47,
+        65.18
+      ],
+      "corners": [
+        [
+          -40.8,
+          65.73
+        ],
+        [
+          64.8,
+          65.73
+        ],
+        [
+          64.8,
+          28.25
+        ],
+        [
+          -40.8,
+          28.25
+        ]
+      ],
+      "grid": [
+        1100,
+        611
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 173,
+    "seaCpu": 5.5,
+    "proj": "globe",
+    "sphereCover": 0.364,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 12.671762553977786,
+    "btn": false,
+    "status": "×"
+  },
+  {
+    "name": "asia-2010-cerca-claro",
+    "ms": 27834,
+    "fases": {
+      "vista": 127,
+      "prep": 127,
+      "quieto": 26263,
+      "captura": 27719,
+      "medidas": 27834
+    },
+    "heapMB": [
+      18,
+      18,
+      20,
+      18
+    ],
+    "navMB": {
+      "browser": 109,
+      "zygote": 102,
+      "gpu-process": 363,
+      "utility": 110,
+      "renderer": 561
+    },
+    "pageMB": 128,
+    "labels": {
+      "place:city": {
+        "n": 55,
+        "ejemplos": [
+          "Fuzhou",
+          "Changsha",
+          "Nanchang",
+          "Yueyang",
+          "Wuhan",
+          "Hefei"
+        ]
+      },
+      "place:state": {
+        "n": 6,
+        "ejemplos": [
+          "Qinghai Province",
+          "Shanxi Province",
+          "Ningxia Hui Autonomous Region",
+          "Arunachal Pradesh",
+          "Sichuan Province",
+          "Hubei"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 5,
+    "detail": "full",
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 5,
+      "bounds": [
+        87.91,
+        26.22,
+        122.09,
+        42.38
+      ],
+      "view": [
+        83.99,
+        24.11,
+        126.01,
+        44.49
+      ],
+      "corners": [
+        [
+          82.9,
+          45.26
+        ],
+        [
+          127.1,
+          45.26
+        ],
+        [
+          127.1,
+          23.11
+        ],
+        [
+          82.9,
+          23.11
+        ]
+      ],
+      "grid": [
+        1100,
+        675
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 31,
+    "seaCpu": 10.4,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 12.671762553977786,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "mediterraneo-9010aC-claro",
+    "ms": 8171,
+    "fases": {
+      "vista": 45,
+      "prep": 45,
+      "quieto": 7723,
+      "captura": 8159,
+      "medidas": 8171
+    },
+    "heapMB": [
+      18,
+      18,
+      18,
+      18
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 102,
+      "gpu-process": 402,
+      "utility": 116,
+      "renderer": 580
+    },
+    "pageMB": 163,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 5,
+    "detail": "physical",
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 5,
+      "bounds": [
+        2.9,
+        29.54,
+        37.1,
+        45.09
+      ],
+      "view": [
+        -1.02,
+        27.49,
+        41.02,
+        47.14
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 31,
+    "seaCpu": 10.4,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 17.146826136766148,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "costa-9010aC-zoom-claro",
+    "ms": 5820,
+    "fases": {
+      "vista": 51,
+      "prep": 51,
+      "quieto": 5301,
+      "captura": 5817,
+      "medidas": 5820
+    },
+    "heapMB": [
+      18,
+      18,
+      18,
+      18
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 102,
+      "gpu-process": 409,
+      "utility": 116,
+      "renderer": 596
+    },
+    "pageMB": 174,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 9,
+    "detail": "physical",
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 9,
+      "bounds": [
+        1.61,
+        40.78,
+        3.39,
+        41.61
+      ],
+      "view": [
+        0.93,
+        40.2,
+        4.07,
+        42.2
+      ],
+      "corners": [
+        [
+          0.78,
+          42.31
+        ],
+        [
+          4.22,
+          42.31
+        ],
+        [
+          4.22,
+          40.08
+        ],
+        [
+          0.78,
+          40.08
+        ]
+      ],
+      "grid": [
+        1100,
+        949
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 31,
+    "seaCpu": 10.4,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 17.146826136766148,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "globo-2026-claro",
+    "ms": 10509,
+    "fases": {
+      "vista": 161,
+      "prep": 161,
+      "quieto": 9609,
+      "captura": 10505,
+      "medidas": 10509
+    },
+    "heapMB": [
+      18,
+      18,
+      19,
+      18
+    ],
+    "navMB": {
+      "browser": 108,
+      "zygote": 102,
+      "gpu-process": 421,
+      "utility": 122,
+      "renderer": 913
+    },
+    "pageMB": 258,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 1.4,
+    "detail": null,
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": true,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 9,
+      "bounds": [
+        1.61,
+        40.78,
+        3.39,
+        41.61
+      ],
+      "view": [
+        0.93,
+        40.2,
+        4.07,
+        42.2
+      ],
+      "corners": [
+        [
+          0.78,
+          42.31
+        ],
+        [
+          4.22,
+          42.31
+        ],
+        [
+          4.22,
+          40.08
+        ],
+        [
+          0.78,
+          40.08
+        ]
+      ],
+      "grid": [
+        1100,
+        949
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 43,
+    "seaCpu": 10.8,
+    "proj": "globe",
+    "sphereCover": 0.116,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": false,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "africa-2026-lejos-claro",
+    "ms": 11863,
+    "fases": {
+      "vista": 50,
+      "prep": 50,
+      "quieto": 11348,
+      "captura": 11859,
+      "medidas": 11863
+    },
+    "heapMB": [
+      18,
+      18,
+      20,
+      18
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 102,
+      "gpu-process": 452,
+      "utility": 121,
+      "renderer": 882
+    },
+    "pageMB": 149,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 2.2,
+    "detail": null,
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": true,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 9,
+      "bounds": [
+        1.61,
+        40.78,
+        3.39,
+        41.61
+      ],
+      "view": [
+        0.93,
+        40.2,
+        4.07,
+        42.2
+      ],
+      "corners": [
+        [
+          0.78,
+          42.31
+        ],
+        [
+          4.22,
+          42.31
+        ],
+        [
+          4.22,
+          40.08
+        ],
+        [
+          0.78,
+          40.08
+        ]
+      ],
+      "grid": [
+        1100,
+        949
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 72,
+    "seaCpu": 7.9,
+    "proj": "globe",
+    "sphereCover": 0.266,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": false,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "africa-2026-cerca-claro",
+    "ms": 9628,
+    "fases": {
+      "vista": 39,
+      "prep": 39,
+      "quieto": 8884,
+      "captura": 9613,
+      "medidas": 9628
+    },
+    "heapMB": [
+      18,
+      18,
+      20,
+      18
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 102,
+      "gpu-process": 497,
+      "utility": 122,
+      "renderer": 855
+    },
+    "pageMB": 160,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 3.2,
+    "detail": null,
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": true,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 9,
+      "bounds": [
+        1.61,
+        40.78,
+        3.39,
+        41.61
+      ],
+      "view": [
+        0.93,
+        40.2,
+        4.07,
+        42.2
+      ],
+      "corners": [
+        [
+          0.78,
+          42.31
+        ],
+        [
+          4.22,
+          42.31
+        ],
+        [
+          4.22,
+          40.08
+        ],
+        [
+          0.78,
+          40.08
+        ]
+      ],
+      "grid": [
+        1100,
+        949
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 107,
+    "seaCpu": 7.2,
+    "proj": "globe",
+    "sphereCover": 0.689,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": false,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "antartida-2026-claro",
+    "ms": 10860,
+    "fases": {
+      "vista": 110,
+      "prep": 110,
+      "quieto": 8805,
+      "captura": 10857,
+      "medidas": 10860
+    },
+    "heapMB": [
+      18,
+      18,
+      20,
+      18
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 102,
+      "gpu-process": 486,
+      "utility": 122,
+      "renderer": 864
+    },
+    "pageMB": 164,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 2,
+    "detail": null,
+    "gap": false,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 2,
+      "bounds": [
+        -180,
+        -90,
+        180,
+        -22.14
+      ],
+      "view": [
+        -180,
+        -84,
+        180,
+        -16.13
+      ],
+      "hidden": "span"
+    },
+    "sea": "visible",
+    "seaTiles": 120,
+    "seaCpu": 6.5,
+    "proj": "globe",
+    "sphereCover": 0.993,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "artico-2026-claro",
+    "ms": 21360,
+    "fases": {
+      "vista": 55,
+      "prep": 55,
+      "quieto": 16318,
+      "captura": 21355,
+      "medidas": 21360
+    },
+    "heapMB": [
+      18,
+      18,
+      20,
+      18
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 102,
+      "gpu-process": 499,
+      "utility": 122,
+      "renderer": 686
+    },
+    "pageMB": 149,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 2,
+    "detail": null,
+    "gap": false,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 2,
+      "bounds": [
+        -180,
+        22.14,
+        180,
+        90
+      ],
+      "view": [
+        -180,
+        16.13,
+        180,
+        84
+      ],
+      "hidden": "span"
+    },
+    "sea": "visible",
+    "seaTiles": 127,
+    "seaCpu": 6.3,
+    "proj": "globe",
+    "sphereCover": 0.993,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "pangea-250Ma-claro",
+    "ms": 7038,
+    "fases": {
+      "vista": 37,
+      "prep": 37,
+      "quieto": 6485,
+      "captura": 7032,
+      "medidas": 7038
+    },
+    "heapMB": [
+      18,
+      18,
+      19,
+      18
+    ],
+    "navMB": {
+      "browser": 104,
+      "zygote": 98,
+      "gpu-process": 186,
+      "utility": 85,
+      "renderer": 246
+    },
+    "pageMB": 45,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 1.4,
+    "detail": null,
+    "gap": false,
+    "borders": null,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": null,
+    "sea": "none",
+    "seaTiles": 0,
+    "seaCpu": null,
+    "proj": "globe",
+    "sphereCover": null,
+    "rueda": null,
+    "lbl": "n/a",
+    "lblFont": null,
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": false,
+    "status": "×"
+  },
+  {
+    "name": "alpes-2026-claro",
+    "ms": 18974,
+    "fases": {
+      "vista": 127,
+      "prep": 127,
+      "quieto": 17928,
+      "captura": 18904,
+      "medidas": 18974
+    },
+    "heapMB": [
+      18,
+      18,
+      19,
+      18
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 98,
+      "gpu-process": 259,
+      "utility": 101,
+      "renderer": 772
+    },
+    "pageMB": 150,
+    "labels": {
+      "place:city": {
+        "n": 6,
+        "ejemplos": [
+          "Novara",
+          "Lugano",
+          "Annecy",
+          "Vercelli",
+          "Biella",
+          "Aosta - Aoste"
+        ]
+      },
+      "place:town": {
+        "n": 21,
+        "ejemplos": [
+          "Bellinzona",
+          "Oyonnax",
+          "Thonon-les-Bains",
+          "Martigny",
+          "Domodossola",
+          "Visp"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 8,
+    "detail": "full",
+    "gap": true,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 8,
+      "bounds": [
+        5.4,
+        45.12,
+        9,
+        46.67
+      ],
+      "view": [
+        4.54,
+        44.46,
+        9.86,
+        47.32
+      ],
+      "corners": [
+        [
+          4.29,
+          47.5
+        ],
+        [
+          10.11,
+          47.5
+        ],
+        [
+          10.11,
+          44.28
+        ],
+        [
+          4.29,
+          44.28
+        ]
+      ],
+      "grid": [
+        1100,
+        874
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 9,
+    "seaCpu": 15.7,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "alpes-2026-sin-fronteras-claro",
+    "ms": 10248,
+    "fases": {
+      "vista": 43,
+      "prep": 93,
+      "quieto": 9849,
+      "captura": 10205,
+      "medidas": 10248
+    },
+    "heapMB": [
+      18,
+      18,
+      19,
+      18
+    ],
+    "navMB": {
+      "browser": 104,
+      "zygote": 98,
+      "gpu-process": 271,
+      "utility": 101,
+      "renderer": 748
+    },
+    "pageMB": 117,
+    "labels": {
+      "mountain_peak:peak": {
+        "n": 41,
+        "ejemplos": [
+          "Mont Chavet",
+          "Le Noirmont",
+          "Grand Cunay",
+          "Crêt de la Goutte",
+          "Le Reculet",
+          "Vanil Blanc"
+        ]
+      },
+      "water_name:lake": {
+        "n": 1,
+        "ejemplos": [
+          "Le Léman"
+        ]
+      },
+      "waterway:river": {
+        "n": 1,
+        "ejemplos": [
+          "Le Rhône"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 8,
+    "detail": "full",
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": false,
+    "off": true,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 8,
+      "bounds": [
+        5.4,
+        45.12,
+        9,
+        46.67
+      ],
+      "view": [
+        4.54,
+        44.46,
+        9.86,
+        47.32
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 9,
+    "seaCpu": 15.7,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 4,
+    "resKm": null,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "mediterraneo-2026-claro",
+    "ms": 8834,
+    "fases": {
+      "vista": 72,
+      "prep": 72,
+      "quieto": 7814,
+      "captura": 8723,
+      "medidas": 8834
+    },
+    "heapMB": [
+      18,
+      18,
+      19,
+      18
+    ],
+    "navMB": {
+      "browser": 104,
+      "zygote": 98,
+      "gpu-process": 333,
+      "utility": 108,
+      "renderer": 788
+    },
+    "pageMB": 125,
+    "labels": {
+      "place:city": {
+        "n": 29,
+        "ejemplos": [
+          "Tiranë",
+          "Algiers",
+          "Tunis",
+          "Tripoli",
+          "Toulouse",
+          "Burgas"
+        ]
+      },
+      "place:state": {
+        "n": 13,
+        "ejemplos": [
+          "Catalunya",
+          "Molise",
+          "Abruzzo",
+          "Sardigna/Sardegna",
+          "Epirus",
+          "Az Zawiyah"
+        ]
+      },
+      "water_name:sea": {
+        "n": 4,
+        "ejemplos": [
+          "Mar Ligure / Mer Ligure",
+          "Jadransko more / Mare Adriatico / Deti Adriatik",
+          "Mediterranean Sea",
+          "Mar Tirreno / Mer Tyrrhénienne"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 5.2,
+    "detail": "full",
+    "gap": true,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 5.2,
+      "bounds": [
+        0.54,
+        30.84,
+        29.46,
+        44.15
+      ],
+      "view": [
+        -2.85,
+        29,
+        32.85,
+        45.98
+      ],
+      "corners": [
+        [
+          -3.08,
+          46.14
+        ],
+        [
+          33.08,
+          46.14
+        ],
+        [
+          33.08,
+          28.81
+        ],
+        [
+          -3.08,
+          28.81
+        ]
+      ],
+      "grid": [
+        1100,
+        671
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 9,
+    "seaCpu": 15.7,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "mediterraneo-2026-sin-fronteras-claro",
+    "ms": 6449,
+    "fases": {
+      "vista": 50,
+      "prep": 95,
+      "quieto": 5976,
+      "captura": 6367,
+      "medidas": 6449
+    },
+    "heapMB": [
+      18,
+      18,
+      19,
+      18
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 98,
+      "gpu-process": 351,
+      "utility": 108,
+      "renderer": 793
+    },
+    "pageMB": 129,
+    "labels": {
+      "water_name:sea": {
+        "n": 5,
+        "ejemplos": [
+          "Mar Ligure / Mer Ligure",
+          "Jadransko more / Mare Adriatico / Deti Adriatik",
+          "Mediterranean Sea",
+          "Mar Tirreno / Mer Tyrrhénienne",
+          "Sea of Crete"
+        ]
+      },
+      "water_name:bay": {
+        "n": 1,
+        "ejemplos": [
+          "Gulf of Gabès"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 5.2,
+    "detail": "full",
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": false,
+    "off": true,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 5.2,
+      "bounds": [
+        0.54,
+        30.84,
+        29.46,
+        44.15
+      ],
+      "view": [
+        -2.85,
+        29,
+        32.85,
+        45.98
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 9,
+    "seaCpu": 15.7,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 4,
+    "resKm": null,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "islandia-2026-sin-fronteras-claro",
+    "ms": 9781,
+    "fases": {
+      "vista": 50,
+      "prep": 409,
+      "quieto": 9392,
+      "captura": 9764,
+      "medidas": 9781
+    },
+    "heapMB": [
+      18,
+      18,
+      19,
+      18
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 98,
+      "gpu-process": 350,
+      "utility": 108,
+      "renderer": 822
+    },
+    "pageMB": 147,
+    "labels": {},
+    "road": {
+      "btnHidden": false,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "z": 6.2,
+    "detail": "full",
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": false,
+    "off": true,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 6.2,
+      "bounds": [
+        -25.62,
+        63.13,
+        -12.38,
+        66.53
+      ],
+      "view": [
+        -27.44,
+        62.29,
+        -10.56,
+        67.37
+      ],
+      "corners": [
+        [
+          -27.86,
+          67.53
+        ],
+        [
+          -10.14,
+          67.53
+        ],
+        [
+          -10.14,
+          62.09
+        ],
+        [
+          -27.86,
+          62.09
+        ]
+      ],
+      "grid": [
+        1100,
+        797
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 9,
+    "seaCpu": 15.7,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 4,
+    "resKm": null,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "carreteras-roma-2026-claro",
+    "ms": 7368,
+    "fases": {
+      "vista": 66,
+      "prep": 584,
+      "quieto": 6576,
+      "captura": 7283,
+      "medidas": 7368
+    },
+    "heapMB": [
+      18,
+      18,
+      20,
+      18
+    ],
+    "navMB": {
+      "browser": 104,
+      "zygote": 98,
+      "gpu-process": 357,
+      "utility": 108,
+      "renderer": 830
+    },
+    "pageMB": 131,
+    "labels": {
+      "place:town": {
+        "n": 3,
+        "ejemplos": [
+          "Frascati",
+          "Tivoli Terme",
+          "Fonte Nuova"
+        ]
+      },
+      "place:village": {
+        "n": 30,
+        "ejemplos": [
+          "Castel di Guido",
+          "Monte Porzio Catone",
+          "Finocchio",
+          "Prato Fiorito",
+          "Castelverde",
+          "Marco Simone"
+        ]
+      },
+      "transportation_name:motorway": {
+        "n": 4,
+        "ejemplos": [
+          "Strada dei Parchi",
+          "Grande Raccordo Anulare",
+          "Autostrada Roma - aeroporto di Fiumicino",
+          "Diramazione Roma Sud"
+        ]
+      },
+      "transportation_name:trunk": {
+        "n": 2,
+        "ejemplos": [
+          "Via Cassia Veientana",
+          "Via Aurelia"
+        ]
+      },
+      "waterway:river": {
+        "n": 1,
+        "ejemplos": [
+          "Tevere"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": true,
+      "capas": 67,
+      "visibles": 67,
+      "dibujados": 524
+    },
+    "z": 11,
+    "detail": "full",
+    "gap": true,
+    "borders": "ne",
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 11,
+      "bounds": [
+        12.27,
+        41.8,
+        12.71,
+        42
+      ],
+      "view": [
+        11.73,
+        41.28,
+        13.25,
+        42.52
+      ],
+      "corners": [
+        [
+          11.65,
+          42.58
+        ],
+        [
+          13.33,
+          42.58
+        ],
+        [
+          13.33,
+          41.22
+        ],
+        [
+          11.65,
+          41.22
+        ]
+      ],
+      "grid": [
+        1013,
+        1100
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 9,
+    "seaCpu": 15.7,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": null,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "carreteras-alpes-2026-sin-fronteras-claro",
+    "ms": 11678,
+    "fases": {
+      "vista": 50,
+      "prep": 676,
+      "quieto": 11053,
+      "captura": 11546,
+      "medidas": 11678
+    },
+    "heapMB": [
+      18,
+      18,
+      19,
+      18
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 98,
+      "gpu-process": 364,
+      "utility": 110,
+      "renderer": 880
+    },
+    "pageMB": 151,
+    "labels": {
+      "mountain_peak:peak": {
+        "n": 56,
+        "ejemplos": [
+          "Pointe des Brasses",
+          "Mont Forchat",
+          "Pointe de Miribel",
+          "Le Môle",
+          "Pointe de Nyon",
+          "Aiguille de Criou"
+        ]
+      },
+      "transportation_name:motorway": {
+        "n": 3,
+        "ejemplos": [
+          "(sin nombre)",
+          "Autostrada della Valle d'Aosta - Autoroute de la Vallée d'Aoste",
+          "Autostrada della Valle d'Aosta"
+        ]
+      },
+      "transportation_name:trunk": {
+        "n": 3,
+        "ejemplos": [
+          "(sin nombre)",
+          "La Route Blanche",
+          "Tunnel du Mont Blanc"
+        ]
+      },
+      "transportation_name:motorway_construction": {
+        "n": 1,
+        "ejemplos": [
+          "(sin nombre)"
+        ]
+      },
+      "waterway:river": {
+        "n": 1,
+        "ejemplos": [
+          "Le Rhône"
+        ]
+      }
+    },
+    "road": {
+      "btnHidden": false,
+      "on": true,
+      "capas": 67,
+      "visibles": 67,
+      "dibujados": 398
+    },
+    "z": 9,
+    "detail": "full",
+    "gap": false,
+    "borders": "ne",
+    "cut": true,
+    "far": false,
+    "off": true,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 9,
+      "bounds": [
+        6.31,
+        45.51,
+        8.09,
+        46.28
+      ],
+      "view": [
+        5.63,
+        44.94,
+        8.77,
+        46.86
+      ],
+      "corners": [
+        [
+          5.48,
+          46.97
+        ],
+        [
+          8.92,
+          46.97
+        ],
+        [
+          8.92,
+          44.82
+        ],
+        [
+          5.48,
+          44.82
+        ]
+      ],
+      "grid": [
+        1100,
+        983
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 9,
+    "seaCpu": 15.7,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "none",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 4,
+    "resKm": null,
+    "btn": true,
+    "status": "×"
+  },
+  {
+    "name": "iconos-europa-1939-claro",
+    "ms": 15240,
+    "fases": {
+      "vista": 80,
+      "sucesos": 6220,
+      "prep": 7721,
+      "quieto": 14533,
+      "captura": 15158,
+      "medidas": 15240
+    },
+    "heapMB": [
+      18,
+      18,
+      21,
+      18
+    ],
+    "navMB": {
+      "browser": 106,
+      "zygote": 101,
+      "gpu-process": 296,
+      "utility": 98,
+      "renderer": 423
+    },
+    "pageMB": 120,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "eventos": {
+      "dibujados": 15,
+      "iconos": 15,
+      "por": {
+        "event": 2,
+        "birth": 3,
+        "death": 5,
+        "publication": 1,
+        "union": 1,
+        "discovery": 2,
+        "tank": 1
+      },
+      "capas": "events-dot:si events-pulse:si events-icon-bob:si events-icon-shake:si events-circle:si",
+      "animacion": false
+    },
+    "z": 4,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -27.48,
+        32.81,
+        57.48,
+        61.78
+      ],
+      "view": [
+        -36.47,
+        29.41,
+        66.47,
+        65.18
+      ],
+      "corners": [
+        [
+          -37.8,
+          65.73
+        ],
+        [
+          67.8,
+          65.73
+        ],
+        [
+          67.8,
+          28.25
+        ],
+        [
+          -37.8,
+          28.25
+        ]
+      ],
+      "grid": [
+        1100,
+        611
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 30,
+    "seaCpu": 8.7,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "iconos-europa-1805-claro",
+    "ms": 10105,
+    "fases": {
+      "vista": 169,
+      "sucesos": 2933,
+      "prep": 4433,
+      "quieto": 7949,
+      "captura": 10061,
+      "medidas": 10105
+    },
+    "heapMB": [
+      18,
+      18,
+      21,
+      18
+    ],
+    "navMB": {
+      "browser": 107,
+      "zygote": 101,
+      "gpu-process": 356,
+      "utility": 102,
+      "renderer": 562
+    },
+    "pageMB": 216,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 0,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "eventos": {
+      "dibujados": 11,
+      "iconos": 11,
+      "por": {
+        "birth": 5,
+        "death": 2,
+        "publication": 1,
+        "musket": 3
+      },
+      "capas": "events-dot:si events-pulse:si events-icon-bob:si events-icon-shake:si events-circle:si",
+      "animacion": false
+    },
+    "z": 4.5,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4.5,
+      "bounds": [
+        -16.43,
+        36.9,
+        36.43,
+        56.56
+      ],
+      "view": [
+        -22.21,
+        34.43,
+        42.21,
+        59.03
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 60,
+    "seaCpu": 7.5,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 0,
+    "ofmCountryShown": 0,
+    "resKm": 14.476799411042863,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "iconos-inglaterra-1066-claro",
+    "ms": 11243,
+    "fases": {
+      "vista": 131,
+      "sucesos": 2173,
+      "prep": 3674,
+      "quieto": 10704,
+      "captura": 11204,
+      "medidas": 11243
+    },
+    "heapMB": [
+      18,
+      18,
+      19,
+      18
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 101,
+      "gpu-process": 384,
+      "utility": 107,
+      "renderer": 613
+    },
+    "pageMB": 217,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "eventos": {
+      "dibujados": 5,
+      "iconos": 5,
+      "por": {
+        "death": 1,
+        "birth": 1,
+        "sword": 3
+      },
+      "capas": "events-dot:si events-pulse:si events-icon-bob:si events-icon-shake:si events-circle:si",
+      "animacion": false
+    },
+    "z": 5,
+    "detail": "physical",
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": false,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 5,
+      "bounds": [
+        -18.03,
+        44.24,
+        16.03,
+        56.63
+      ],
+      "view": [
+        -21.94,
+        42.5,
+        19.94,
+        58.37
+      ],
+      "corners": [
+        [
+          -23.35,
+          59.1
+        ],
+        [
+          21.35,
+          59.1
+        ],
+        [
+          21.35,
+          41.45
+        ],
+        [
+          -23.35,
+          41.45
+        ]
+      ],
+      "grid": [
+        1100,
+        691
+      ]
+    },
+    "sea": "none",
+    "seaTiles": 65,
+    "seaCpu": 7.4,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 14.77403996118104,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "ventana-europa-1936-1-ano-s-claro",
+    "ms": 42323,
+    "fases": {
+      "vista": 160,
+      "sucesos": 2190,
+      "quieto": 36769,
+      "captura": 42296,
+      "medidas": 42323
+    },
+    "heapMB": [
+      18,
+      18,
+      21,
+      18
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 101,
+      "gpu-process": 383,
+      "utility": 109,
+      "renderer": 660
+    },
+    "pageMB": 139,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "eventos": {
+      "dibujados": 11,
+      "iconos": 15,
+      "por": {
+        "death": 6,
+        "birth": 5,
+        "event": 2,
+        "ceremony": 1,
+        "political": 1
+      },
+      "capas": "events-dot:si events-pulse:si events-icon-bob:si events-icon-shake:si events-circle:si",
+      "animacion": false
+    },
+    "ventana": {
+      "avanzoAnios": 32.57,
+      "tasaFinal": 0.54,
+      "ventana": {
+        "pastDays": 1185.078395301949,
+        "futureDays": 39.502613176731636,
+        "flowing": true
+      },
+      "dibujados": 25,
+      "impMin": 0.78,
+      "niveles": [
+        0.32,
+        0.55,
+        0.8,
+        1
+      ]
+    },
+    "z": 4,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -27.48,
+        32.81,
+        57.48,
+        61.78
+      ],
+      "view": [
+        -36.47,
+        29.41,
+        66.47,
+        65.18
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 65,
+    "seaCpu": 7.4,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 17.55541462476974,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "tipos-sin-personas-europa-1939-claro",
+    "ms": 11225,
+    "fases": {
+      "vista": 47,
+      "sucesos": 253,
+      "prep": 1794,
+      "quieto": 9959,
+      "captura": 11185,
+      "medidas": 11225
+    },
+    "heapMB": [
+      18,
+      18,
+      20,
+      18
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 101,
+      "gpu-process": 389,
+      "utility": 109,
+      "renderer": 672
+    },
+    "pageMB": 153,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "eventos": {
+      "dibujados": 4,
+      "iconos": 4,
+      "por": {
+        "publication": 1,
+        "event": 1,
+        "treaty": 1,
+        "discovery": 1
+      },
+      "capas": "events-dot:si events-pulse:si events-icon-bob:si events-icon-shake:si events-circle:si",
+      "animacion": false
+    },
+    "tipos": {
+      "mascara": 384,
+      "casilleros": 14,
+      "marcados": 12
+    },
+    "z": 4,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -27.48,
+        32.81,
+        57.48,
+        61.78
+      ],
+      "view": [
+        -36.47,
+        29.41,
+        66.47,
+        65.18
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 65,
+    "seaCpu": 7.4,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 14.183415797035229,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "barrido-europa-1936-10-anos-claro",
+    "ms": 22214,
+    "fases": {
+      "vista": 142,
+      "sucesos": 212,
+      "prep": 12388,
+      "quieto": 20692,
+      "captura": 22153,
+      "medidas": 22214
+    },
+    "heapMB": [
+      18,
+      18,
+      21,
+      18
+    ],
+    "navMB": {
+      "browser": 105,
+      "zygote": 101,
+      "gpu-process": 402,
+      "utility": 109,
+      "renderer": 701
+    },
+    "pageMB": 192,
+    "labels": {},
+    "road": {
+      "btnHidden": true,
+      "on": false,
+      "capas": 67,
+      "visibles": 0,
+      "dibujados": 0
+    },
+    "eventos": {
+      "dibujados": 13,
+      "iconos": 13,
+      "por": {
+        "birth": 7,
+        "death": 4,
+        "publication": 1,
+        "tank": 1
+      },
+      "capas": "events-dot:si events-pulse:si events-icon-bob:si events-icon-shake:si events-circle:si",
+      "animacion": false
+    },
+    "barrido": {
+      "ini": {
+        "jd0": 2428351.0869791666,
+        "activo": true,
+        "destino": 2432003.0869791666,
+        "anioIni": 1936
+      },
+      "medio": {
+        "jd": 2428351.0869791666,
+        "activo": true,
+        "mostrados": 13,
+        "ventana": {
+          "pastDays": 365,
+          "futureDays": 0,
+          "flowing": false
+        },
+        "anio": 1936,
+        "toasts": 0
+      },
+      "fin": {
+        "jd": 2432003.0869791666,
+        "activo": false,
+        "anio": 1946,
+        "mostrados": 13,
+        "ventana": {
+          "pastDays": 365,
+          "futureDays": 0,
+          "flowing": false
+        }
+      },
+      "llegoExacto": true
+    },
+    "z": 4,
+    "detail": null,
+    "gap": true,
+    "cut": false,
+    "far": false,
+    "off": false,
+    "natural": true,
+    "natFailed": false,
+    "gapDbg": {
+      "z": 4,
+      "bounds": [
+        -27.48,
+        32.81,
+        57.48,
+        61.78
+      ],
+      "view": [
+        -36.47,
+        29.41,
+        66.47,
+        65.18
+      ]
+    },
+    "sea": "visible",
+    "seaTiles": 65,
+    "seaCpu": 7.4,
+    "proj": "globe",
+    "sphereCover": 1,
+    "rueda": null,
+    "lbl": "visible",
+    "lblFont": [
+      "Noto Sans Bold"
+    ],
+    "ofmCountryLayers": 4,
+    "ofmCountryShown": 0,
+    "resKm": 16.723882435966203,
+    "btn": true,
+    "status": "×Loading plate-model coastlines…"
+  },
+  {
+    "name": "solar-0-mapa",
+    "open": false,
+    "status": "×← Back to Earth"
+  },
+  {
+    "name": "solar-1-umbral",
+    "open": true,
+    "status": "×\nEarth\nDistance to Earth: 292,619 km\nDistance to the Sun: 1 AU · light takes 8.2 min\nRadius: 6,378 km (NASA NSSDCA)\nThe Earth is the map of this date, oriented with the camera (real sidereal time) and at its true size.\nMeasured error of the position of its centre (JPL Horizons/DE441) in this era (1"
+  },
+  {
+    "name": "solar-2-luna",
+    "open": true,
+    "status": "×\nEarth\nDistance to Earth: 824,712 km\nDistance to the Sun: 1 AU · light takes 8.2 min\nRadius: 6,378 km (NASA NSSDCA)\nThe Earth is the map of this date, oriented with the camera (real sidereal time) and at its true size.\nMeasured error of the position of its centre (JPL Horizons/DE441) in this era (1"
+  },
+  {
+    "name": "solar-3-sol",
+    "open": true,
+    "status": "×\nEarth\nDistance to Earth: 6,550,924 km\nDistance to the Sun: 1 AU · light takes 8.2 min\nRadius: 6,378 km (NASA NSSDCA)\nThe Earth is the map of this date, oriented with the camera (real sidereal time) and at its true size.\nA dot with a ring is not to scale: the body is smaller than a dot at this dist"
+  },
+  {
+    "name": "solar-4-interior",
+    "open": true,
+    "status": "×\nEarth\nDistance to Earth: 0.2 AU\nDistance to the Sun: 1 AU · light takes 8.2 min\nRadius: 6,378 km (NASA NSSDCA)\nA dot with a ring is not to scale: the body is smaller than a dot at this distance. Discs are.\nMeasured error of the position of its centre (JPL Horizons/DE441) in this era (1700-2200): u"
+  },
+  {
+    "name": "solar-5-sistema",
+    "open": true,
+    "status": "×\nEarth\nDistance to Earth: 1.7 AU\nDistance to the Sun: 1 AU · light takes 8.2 min\nRadius: 6,378 km (NASA NSSDCA)\nA dot with a ring is not to scale: the body is smaller than a dot at this distance. Discs are.\nMeasured error of the position of its centre (JPL Horizons/DE441) in this era (1700-2200): u"
+  },
+  {
+    "name": "solar-sistema",
+    "open": true,
+    "status": "×\nSun\nDistance to Sun: 75 AU\nRadius: 695,700 km (IAU 2015 B3 (nominal))\nA dot with a ring is not to scale: the body is smaller than a dot at this distance. Discs are.\nThe Sun is the origin of this frame: it has no position error of its own.\n← Back to Earth"
+  },
+  {
+    "name": "solar-jupiter",
+    "open": true,
+    "status": "×\nJupiter\nDistance to Jupiter: 428,952 km\nDistance to the Sun: 5.3 AU · light takes 44.3 min\nRadius: 71,492 km (NASA NSSDCA)\nTexture: cloud tops as seen by Cassini in December 2000 (NASA/JPL/SSI). The bands are stable; the spots change and do not show how it looks today.\nA dot with a ring is not to "
+  },
+  {
+    "name": "solar-luna",
+    "open": true,
+    "status": "×\nMoon\nDistance to Moon: 10,425 km\nDistance to the Sun: 1 AU · light takes 8.2 min\nRadius: 1,737.5 km (NASA NSSDCA)\nTexture: LROC WAC colour mosaic (NASA/GSFC/ASU); the poles are filled with LOLA albedo. NASA SVS.\nA dot with a ring is not to scale: the body is smaller than a dot at this distance. Di"
+  },
+  {
+    "name": "solar-sol",
+    "error": "captura: page.screenshot: Timeout 120000ms exceeded."
+  },
+  {
+    "name": "solar-tierra",
+    "open": false,
+    "status": "×EarthDistance to Earth: 4,174,154 kmDistance to the Sun: 1 AU · light takes 8.2 minRadius: 6,378 km (NASA NSSDCA)A dot with a ring is not to scale: the body is smaller than a dot at this distance. Discs are.Measured error of the position of its centre (JPL Horizons/DE441) in this era (1700-2200): u"
+  },
+  {
+    "name": "solar-1492",
+    "open": true,
+    "status": "×\nEarth\nDistance to Earth: 3,031,643 km\nDistance to the Sun: 1 AU · light takes 8.2 min\nRadius: 6,378 km (NASA NSSDCA)\nThe Earth is the map of this date, oriented with the camera (real sidereal time) and at its true size.\nA dot with a ring is not to scale: the body is smaller than a dot at this dist"
+  }
+]
