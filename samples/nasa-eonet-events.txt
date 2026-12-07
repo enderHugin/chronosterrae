@@ -1,0 +1,89 @@
+{
+	"title": "EONET Events",
+	"description": "Natural events from EONET.",
+	"link": "https://eonet.gsfc.nasa.gov/api/v3/events",
+	"events": [
+		{
+			"id": "EONET_26868",
+			"title": "Tropical Cyclone Xavier",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+			"closed": null,
+				"categories": [
+					{
+					"id": "severeStorms",
+					"title": "Severe Storms"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "JTWC",
+					"url": "https://www.metoc.navy.mil/jtwc/products/sh0627.tcw"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 35.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-03T12:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 175.6, -9.9 ]
+							},
+
+							{
+							"magnitudeValue": 45.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-03T18:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 174.8, -10.3 ]
+							},
+
+							{
+							"magnitudeValue": 45.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-04T00:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 174.1, -10.7 ]
+							},
+
+							{
+							"magnitudeValue": 40.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-04T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 172.7, -10.9 ]
+							},
+
+							{
+							"magnitudeValue": 40.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-04T12:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 171.5, -11.2 ]
+							},
+
+							{
+							"magnitudeValue": 40.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-04T18:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 170.5, -11.3 ]
+							},
+
+							{
+							"magnitudeValue": 35.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-05T00:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 169, -11 ]
+							}
+
+						
+			]
+		}
+
+		]
+}
