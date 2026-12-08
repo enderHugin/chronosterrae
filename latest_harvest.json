@@ -1,29 +1,48 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "harvest_date": "2026-12-07T13:01:32.537Z",
-    "source_date": "2026/12/06",
+    "harvest_date": "2026-12-08T14:10:28.440Z",
+    "source_date": "2026/12/07",
     "node_origin": "ChronosTerrae_Harvester_0.2",
-    "total_anomalies_detected": 1,
+    "total_anomalies_detected": 2,
     "status": "ok"
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "name": "2009 Fort Hood shooting",
-        "timestamp": "2009-11-05T00:00:00Z",
-        "date_precision": "day",
-        "harvest_date": "2026-12-07T13:01:32.537Z",
-        "source": "Wikidata:Q473862",
+        "name": "Terracotta Army",
+        "timestamp": "Indeterminado",
+        "date_precision": "unknown",
+        "harvest_date": "2026-12-08T14:10:28.440Z",
+        "source": "Wikidata:Q47672",
         "tier": "Ingesta Cruda (Tier 2)",
         "confidence": 0.6
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.79638889,
-          31.1425
+          109.273055555,
+          34.385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Attack on Pearl Harbor",
+        "timestamp": "1941-12-07T00:00:00Z",
+        "date_precision": "day",
+        "harvest_date": "2026-12-08T14:10:28.440Z",
+        "source": "Wikidata:Q52418",
+        "tier": "Ingesta Cruda (Tier 2)",
+        "confidence": 0.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.95,
+          21.365
         ]
       }
     }
