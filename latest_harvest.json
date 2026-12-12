@@ -1,39 +1,20 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "harvest_date": "2026-12-11T19:16:50.304Z",
-    "source_date": "2026/12/10",
+    "harvest_date": "2026-12-12T17:57:15.406Z",
+    "source_date": "2026/12/11",
     "node_origin": "ChronosTerrae_Harvester_0.2",
-    "total_anomalies_detected": 2,
+    "total_anomalies_detected": 1,
     "status": "ok"
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "name": "2026 Tumbler Ridge shootings",
-        "timestamp": "2026-02-10T00:00:00Z",
-        "date_precision": "day",
-        "harvest_date": "2026-12-11T19:16:50.304Z",
-        "source": "Wikidata:Q138131899",
-        "tier": "Ingesta Cruda (Tier 2)",
-        "confidence": 0.6
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -121.0016,
-          55.1238
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "name": "Israel",
         "timestamp": "Indeterminado",
         "date_precision": "unknown",
-        "harvest_date": "2026-12-11T19:16:50.304Z",
+        "harvest_date": "2026-12-12T17:57:15.406Z",
         "source": "Wikidata:Q801",
         "tier": "Ingesta Cruda (Tier 2)",
         "confidence": 0.6
