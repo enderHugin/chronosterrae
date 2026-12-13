@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "harvest_date": "2026-12-12T17:57:15.406Z",
-    "source_date": "2026/12/11",
+    "harvest_date": "2026-12-13T17:21:35.506Z",
+    "source_date": "2026/12/12",
     "node_origin": "ChronosTerrae_Harvester_0.2",
     "total_anomalies_detected": 1,
     "status": "ok"
@@ -11,19 +11,19 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Israel",
-        "timestamp": "Indeterminado",
-        "date_precision": "unknown",
-        "harvest_date": "2026-12-12T17:57:15.406Z",
-        "source": "Wikidata:Q801",
+        "name": "2026 Milwaukee Islamic Dawa Center shooting",
+        "timestamp": "2026-12-11T00:00:00Z",
+        "date_precision": "day",
+        "harvest_date": "2026-12-13T17:21:35.506Z",
+        "source": "Wikidata:Q142495178",
         "tier": "Ingesta Cruda (Tier 2)",
         "confidence": 0.6
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35,
-          31
+          -87.95,
+          43.1103
         ]
       }
     }
