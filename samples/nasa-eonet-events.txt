@@ -1,0 +1,121 @@
+{
+	"title": "EONET Events",
+	"description": "Natural events from EONET.",
+	"link": "https://eonet.gsfc.nasa.gov/api/v3/events",
+	"events": [
+		{
+			"id": "EONET_27088",
+			"title": "Tropical Cyclone Yani",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+			"closed": null,
+				"categories": [
+					{
+					"id": "severeStorms",
+					"title": "Severe Storms"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "JTWC",
+					"url": "https://www.metoc.navy.mil/jtwc/products/sh0727.tcw"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 35.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-11T18:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -171.5, -7.7 ]
+							},
+
+							{
+							"magnitudeValue": 40.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-12T00:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -171.1, -7.6 ]
+							},
+
+							{
+							"magnitudeValue": 40.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-12T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -170.4, -7.7 ]
+							},
+
+							{
+							"magnitudeValue": 50.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-12T12:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -169.7, -7.8 ]
+							},
+
+							{
+							"magnitudeValue": 55.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-12T18:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -168.9, -7.9 ]
+							},
+
+							{
+							"magnitudeValue": 60.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-13T00:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -167.9, -8.3 ]
+							},
+
+							{
+							"magnitudeValue": 70.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-13T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -167.2, -8.7 ]
+							},
+
+							{
+							"magnitudeValue": 65.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-13T12:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -166.4, -9.3 ]
+							},
+
+							{
+							"magnitudeValue": 80.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-13T18:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -165.9, -9.9 ]
+							},
+
+							{
+							"magnitudeValue": 85.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-14T00:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -165.7, -10.3 ]
+							},
+
+							{
+							"magnitudeValue": 85.00,
+					"magnitudeUnit": "kts",
+					"date": "2026-12-14T06:00:00Z",
+					"type": "Point", 
+							"coordinates": [ -165.4, -10.5 ]
+							}
+
+						
+			]
+		}
+
+		]
+}
