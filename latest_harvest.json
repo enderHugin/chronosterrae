@@ -1,29 +1,67 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "harvest_date": "2026-12-15T22:53:24.987Z",
-    "source_date": "2026/12/14",
+    "harvest_date": "2026-12-16T14:09:19.958Z",
+    "source_date": "2026/12/15",
     "node_origin": "ChronosTerrae_Harvester_0.2",
-    "total_anomalies_detected": 1,
+    "total_anomalies_detected": 3,
     "status": "ok"
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "name": "2026 Barič explosion",
-        "timestamp": "2026-12-12T00:00:00Z",
+        "name": "2026 Milwaukee Islamic Dawa Center shooting",
+        "timestamp": "2026-12-11T00:00:00Z",
         "date_precision": "day",
-        "harvest_date": "2026-12-15T22:53:24.987Z",
-        "source": "Wikidata:Q142511293",
+        "harvest_date": "2026-12-16T14:09:19.958Z",
+        "source": "Wikidata:Q142495178",
         "tier": "Ingesta Cruda (Tier 2)",
         "confidence": 0.6
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.259166666,
-          44.655555555
+          -87.95,
+          43.1103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Killing of Alex Pretti",
+        "timestamp": "2026-01-24T00:00:00Z",
+        "date_precision": "day",
+        "harvest_date": "2026-12-16T14:09:19.958Z",
+        "source": "Wikidata:Q137880720",
+        "tier": "Ingesta Cruda (Tier 2)",
+        "confidence": 0.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.277972222,
+          44.955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sandy Hook Elementary School shooting",
+        "timestamp": "2012-12-14T00:00:00Z",
+        "date_precision": "day",
+        "harvest_date": "2026-12-16T14:09:19.958Z",
+        "source": "Wikidata:Q906933",
+        "tier": "Ingesta Cruda (Tier 2)",
+        "confidence": 0.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.2786,
+          41.42
         ]
       }
     }
