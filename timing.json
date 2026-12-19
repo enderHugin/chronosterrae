@@ -1,0 +1,107 @@
+[
+  {
+    "label": "frio",
+    "year": 1914,
+    "kind": "borders",
+    "msBordersApplied": 1022,
+    "msGapImage": 1022,
+    "gapPhases": {
+      "cached": false,
+      "classifyMs": 110,
+      "paintMs": 33,
+      "cells": 724900,
+      "polities": 26
+    },
+    "files": []
+  },
+  {
+    "label": "frio",
+    "year": 1880,
+    "kind": "borders",
+    "msBordersApplied": 14,
+    "msGapImage": 572,
+    "gapPhases": {
+      "cached": false,
+      "classifyMs": 149,
+      "paintMs": 13,
+      "cells": 724900,
+      "polities": 22
+    },
+    "files": []
+  },
+  {
+    "label": "frio",
+    "year": 1815,
+    "kind": "borders",
+    "msBordersApplied": 16,
+    "msGapImage": 1731,
+    "gapPhases": {
+      "cached": false,
+      "classifyMs": 306,
+      "paintMs": 27,
+      "cells": 724900,
+      "polities": 52
+    },
+    "files": []
+  },
+  {
+    "label": "frio",
+    "year": 1783,
+    "kind": "borders",
+    "msBordersApplied": 13,
+    "msGapImage": 673,
+    "gapPhases": {
+      "cached": false,
+      "classifyMs": 191,
+      "paintMs": 14,
+      "cells": 724900,
+      "polities": 53
+    },
+    "files": []
+  },
+  {
+    "label": "en-memoria",
+    "year": 1914,
+    "kind": "borders",
+    "msBordersApplied": 12,
+    "msGapImage": 310,
+    "gapPhases": {
+      "cached": true,
+      "total": 9
+    },
+    "files": []
+  },
+  {
+    "label": "en-memoria",
+    "year": 1880,
+    "kind": "borders",
+    "msBordersApplied": 13,
+    "msGapImage": 304,
+    "gapPhases": {
+      "cached": true,
+      "total": 5
+    },
+    "files": []
+  },
+  {
+    "label": "pangea",
+    "year": -249998000,
+    "kind": "land",
+    "msLandApplied": 15,
+    "files": []
+  },
+  {
+    "label": "pangea-otro",
+    "year": -119998000,
+    "kind": "land",
+    "msLandApplied": 145,
+    "files": []
+  },
+  {
+    "label": "pangea-otro",
+    "year": -65998000,
+    "kind": "land",
+    "msLandApplied": 115,
+    "files": []
+  }
+]
