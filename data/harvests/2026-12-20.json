@@ -1,0 +1,31 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "harvest_date": "2026-12-20T09:12:34.315Z",
+    "source_date": "2026/12/19",
+    "node_origin": "ChronosTerrae_Harvester_0.2",
+    "total_anomalies_detected": 1,
+    "status": "ok"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "killing of Brian Thompson",
+        "timestamp": "2024-12-04T00:00:00Z",
+        "date_precision": "day",
+        "harvest_date": "2026-12-20T09:12:34.315Z",
+        "source": "Wikidata:Q131389544",
+        "tier": "Ingesta Cruda (Tier 2)",
+        "confidence": 0.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.979388888,
+          40.762666666
+        ]
+      }
+    }
+  ]
+}
