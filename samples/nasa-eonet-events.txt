@@ -1,0 +1,41 @@
+{
+	"title": "EONET Events",
+	"description": "Natural events from EONET.",
+	"link": "https://eonet.gsfc.nasa.gov/api/v3/events",
+	"events": [
+		{
+			"id": "EONET_27297",
+			"title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+			"closed": null,
+				"categories": [
+					{
+					"id": "wildfires",
+					"title": "Wildfires"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "IRWIN",
+					"url": "https://irwin.doi.gov/observer/incidents/2026-TXTPR-000061"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": 2166.00,
+					"magnitudeUnit": "acres",
+					"date": "2026-12-15T16:30:00Z",
+					"type": "Point", 
+							"coordinates": [ -93.939825, 29.692123 ]
+							}
+
+						
+			]
+		}
+
+		]
+}
