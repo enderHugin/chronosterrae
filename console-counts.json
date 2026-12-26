@@ -1,0 +1,17 @@
+{
+  "total": 143,
+  "top": [
+    {
+      "n": 120,
+      "m": "error Failed to load resource: the server responded with a status of 503 ()"
+    },
+    {
+      "n": 12,
+      "m": "warning Expected value to be of type number, but found null instead."
+    },
+    {
+      "n": 11,
+      "m": "error Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+    }
+  ]
+}
