@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "harvest_date": "2026-12-29T10:42:47.135Z",
-    "source_date": "2026/12/28",
+    "harvest_date": "2026-12-30T10:30:10.411Z",
+    "source_date": "2026/12/29",
     "node_origin": "ChronosTerrae_Harvester_0.2",
     "total_anomalies_detected": 3,
     "status": "ok"
@@ -14,7 +14,7 @@
         "name": "Cuba",
         "timestamp": "Indeterminado",
         "date_precision": "unknown",
-        "harvest_date": "2026-12-29T10:42:47.135Z",
+        "harvest_date": "2026-12-30T10:30:10.411Z",
         "source": "Wikidata:Q241",
         "tier": "Ingesta Cruda (Tier 2)",
         "confidence": 0.6
@@ -33,7 +33,7 @@
         "name": "2026 United States attack on Cuba",
         "timestamp": "2026-12-28T00:00:00Z",
         "date_precision": "day",
-        "harvest_date": "2026-12-29T10:42:47.135Z",
+        "harvest_date": "2026-12-30T10:30:10.411Z",
         "source": "Wikidata:Q143198398",
         "tier": "Ingesta Cruda (Tier 2)",
         "confidence": 0.6
@@ -41,8 +41,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.333333333,
-          23.145833333
+          -82.335555555,
+          23.143055555
         ]
       }
     },
@@ -52,7 +52,7 @@
         "name": "Bay of Pigs invasion",
         "timestamp": "1961-04-20T00:00:00Z",
         "date_precision": "day",
-        "harvest_date": "2026-12-29T10:42:47.135Z",
+        "harvest_date": "2026-12-30T10:30:10.411Z",
         "source": "Wikidata:Q191721",
         "tier": "Ingesta Cruda (Tier 2)",
         "confidence": 0.6
