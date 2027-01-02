@@ -1,0 +1,99 @@
+{
+  "W": 1280,
+  "H": 800,
+  "points": 56,
+  "pointsWithPolitics": 52,
+  "basePct": 100,
+  "runs": [
+    {
+      "label": "frio",
+      "year": 1400,
+      "completed": true,
+      "frames": 13,
+      "minPct": 100,
+      "series": [
+        {
+          "t": 82,
+          "pct": 100,
+          "src": true,
+          "gap": true,
+          "by": 1945,
+          "load": true,
+          "swap": false
+        },
+        {
+          "t": 3745,
+          "pct": 100,
+          "src": true,
+          "gap": true,
+          "by": 1400,
+          "load": false,
+          "swap": true
+        },
+        {
+          "t": 4364,
+          "pct": 100,
+          "src": false,
+          "gap": true,
+          "by": 1400,
+          "load": false,
+          "swap": false
+        },
+        {
+          "t": 4920,
+          "pct": 100,
+          "src": true,
+          "gap": true,
+          "by": 1400,
+          "load": false,
+          "swap": false
+        }
+      ]
+    },
+    {
+      "label": "en-memoria",
+      "year": 1945,
+      "completed": true,
+      "frames": 6,
+      "minPct": 100,
+      "series": [
+        {
+          "t": 19,
+          "pct": 100,
+          "src": true,
+          "gap": true,
+          "by": 1400,
+          "load": false,
+          "swap": false
+        },
+        {
+          "t": 714,
+          "pct": 100,
+          "src": true,
+          "gap": true,
+          "by": 1945,
+          "load": false,
+          "swap": true
+        },
+        {
+          "t": 1166,
+          "pct": 100,
+          "src": false,
+          "gap": true,
+          "by": 1945,
+          "load": false,
+          "swap": false
+        },
+        {
+          "t": 2431,
+          "pct": 100,
+          "src": true,
+          "gap": true,
+          "by": 1945,
+          "load": false,
+          "swap": false
+        }
+      ]
+    }
+  ]
+}
